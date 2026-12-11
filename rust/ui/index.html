@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <title>Exile Desk</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="desk.css">
+  <script src="theme.js"></script>
+  <style>
+    :root {
+      color-scheme: dark;
+      background: color-mix(in srgb, var(--bg) calc(var(--app-opacity, 1) * 100%), transparent);
+      color: var(--text);
+    }
+    body {
+      margin: 0;
+      padding: 20px;
+      background: transparent !important;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--edge);
+      border-radius: 8px;
+      padding: 16px;
+    }
+    h1 {
+      margin: 0 0 8px 0;
+      font-size: 1rem;
+      color: var(--accent);
+    }
+    p {
+      margin: 0;
+      font-size: 0.813rem;
+      color: var(--muted);
+    }
+    .build-stage { margin: 8px 0; }
+    .gear-slots { display:grid; grid-template-columns:repeat(auto-fit,minmax(95px,1fr)); gap:8px; margin:8px 0; }
+    .gear-slots button { display:flex; flex-direction:column; gap:4px; align-items:center; background:var(--raised); color:inherit; border:1px solid var(--edge-strong); padding:8px; border-radius:5px; }
+    .gear-slots img { width:82px; height:92px; object-fit:contain; }
+    .gear-tip { white-space: pre-wrap; background:var(--raised); color:var(--text); border:1px solid var(--edge-strong); max-width:min(500px,80vw); max-height:60vh; padding:12px; }
+    .gem-groups img { width:26px; height:26px; vertical-align: middle; object-fit:contain; margin:3px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+<header class="desk-title"><button id="nav-toggle" type="button" aria-label="Menüyü daralt" aria-expanded="true">☰</button><img src="exile-desk-icon.png" alt=""><h1>Exile Desk</h1><span id="title-league"></span><button id="title-update" type="button" hidden>⬇ Güncelleme var</button></header>
+<nav class="desk-nav" aria-label="Uygulama bölümleri">
+  <small>GENEL</small>
+  <button type="button" data-page="home" aria-current="page"><span aria-hidden="true">⌂</span>Ana Sayfa</button>
+  <button type="button" data-page="market"><span aria-hidden="true">⚖</span>Ekonomi</button>
+  <button type="button" data-page="regex"><span aria-hidden="true">⌕</span>Regex Oluşturucu</button>
+  <button type="button" data-page="craft"><span aria-hidden="true">⚒</span>Craft Simülatörü</button>
+  <button type="button" data-page="instill"><span aria-hidden="true">✦</span>Instilling</button>
+  <small>OYUN İÇİ</small>
+  <button type="button" data-page="builds"><span aria-hidden="true">▤</span>Build Planner</button>
+  <button type="button" data-page="campaign"><span aria-hidden="true">◫</span>Campaign</button>
+  <button type="button" data-page="settings"><span aria-hidden="true">⚙</span>Ayarlar</button>
+</nav>
+<main>
+<section data-panel="home" class="home">
+  <header class="section-banner"><h2>Ana Sayfa</h2><p>Lig, kurlar, favoriler ve oturum özetin</p></header>
+  <div class="home-stats">
+    <article><small>Lig</small><strong id="home-league">—</strong><p id="home-updated">Fiyatlar yükleniyor…</p></article>
+    <article><small>1 Divine Orb</small><strong id="home-divine">—</strong><p>Exalted Orb karşılığı</p></article>
+    <article><small>1 Chaos Orb</small><strong id="home-chaos">—</strong><p>Exalted Orb karşılığı</p></article>
+    <article><small>Eşya fiyatı kontrolü</small><strong id="home-price-key">Ctrl + Alt + D</strong><p>Oyunda imleci eşyanın üstüne getir ve kısayola bas.</p></article>
+  </div>
+  <div class="home-grid">
+  <article class="home-favorites">
+    <header><h2>Favori Eşyalar</h2><button type="button" data-go="market">Ekonomiye git</button></header>
+    <div id="home-favorites"><p>Ekonomide yıldız verdiğin eşyalar burada görünür.</p></div>
+  </article>
+<article class="home-session"><h2>Oturum</h2><div id="home-session"><p>Client.txt okunuyor…</p></div></article>
+<article class="home-session"><h2>Sürüm takvimi ve Stash indirimi</h2><div id="home-calendar"><p>poe2db.tw okunuyor…</p></div></article>
+</div>
+</section><section data-panel="market" class="market" hidden>
+    <div class="market-toolbar">
+      <input id="search" type="search" placeholder="Tüm borsada eşya ara… (ör. Divine, rune, Tabula)" aria-label="Eşya ara">
+      <div class="market-league"><small>Lig</small><strong id="market-league">—</strong><select id="league-select" aria-label="Lig" hidden></select></div><label class="favorite-toggle"><input type="checkbox" id="favorites-only"> Favoriler</label>
+      <label><small>Para birimi</small><select id="economy-unit"><option value="auto">Otomatik · Ex/Div</option><option value="exalted">Exalted</option><option value="chaos">Chaos</option><option value="divine">Divine</option></select></label>
+      <button id="refresh" type="button">Fiyatları yenile</button>
+    </div>
+  <aside class="market-sidebar" aria-label="Ekonomi kategorileri"><h3>Kategoriler</h3><div id="market-categories"></div></aside>
+  <div class="market-content">
+    <header class="market-header"><div><h2 id="market-title">Ekonomi</h2><p id="status" role="status">Fiyatlar yükleniyor…</p></div></header>
+    <div class="market-table"><table><thead><tr><th scope="col"><span class="sr-only">Favori</span></th><th scope="col">Eşya</th><th scope="col">Değer</th><th scope="col">Son 7 gün</th><th scope="col">Hacim</th></tr></thead><tbody id="items"></tbody></table>
+      <p class="market-empty" id="market-empty" role="status" hidden></p>
+    </div>
+    <footer class="market-footer"><span id="market-count"></span><button id="market-prev" type="button">Önceki</button><button id="market-next" type="button">Sonraki</button></footer>
+  </div>
+</section>
+<section data-panel="settings" hidden><header class="section-banner"><h2>Ayarlar</h2><p>Overlay, kısayol, görünüm ve bildirimler</p></header><div class="settings-card"><button data-overlay="campaign-overlay">Campaign overlay</button>
+<button data-overlay="gems-overlay">Skill Gems overlay</button>
+<button data-overlay="shortcuts-overlay">Kısayollar overlay</button><p id="overlay-status" role="status"></p>
+</div><details class="settings-card" open><summary>Overlay arka planı</summary><label>Oyun içi overlay menüsü Ctrl + Alt + <select id="menu-shortcut"></select></label><p id="menu-shortcut-status" role="status"></p>
+<label>Rota sayacı Ctrl + Alt + <select id="route-shortcut"></select></label>
+<label class="setting-row"><span>Rota sayacı</span><input id="route-opacity" type="range" min="0" max="100" value="78"><output></output></label>
+<button id="enable-route-timer" type="button">Rota sayacını başlat</button><p id="route-settings-status" role="status"></p>
+<label class="setting-row"><span>Campaign zemini </span><input data-opacity="campaign-overlay" type="range" min="0" max="100" value="50"><output></output></label>
+<div class="setting-row preset-row" data-presets="campaign-overlay"><span>Campaign hızlı seçim</span><span class="presets"><button type="button" data-value="100" aria-pressed="false">100%</button><button type="button" data-value="75" aria-pressed="false">75%</button><button type="button" data-value="50" aria-pressed="false">50%</button><button type="button" data-value="25" aria-pressed="false">25%</button><button type="button" data-value="0" aria-pressed="false">0%</button></span><span></span></div>
+<label class="setting-row"><span>Campaign yazısı (XP bar) </span><input data-opacity="campaign-text" type="range" min="0" max="100" value="100"><output></output></label>
+<div class="setting-row preset-row" data-presets="campaign-text"><span>Campaign yazısı hızlı seçim</span><span class="presets"><button type="button" data-value="100" aria-pressed="false">100%</button><button type="button" data-value="75" aria-pressed="false">75%</button><button type="button" data-value="50" aria-pressed="false">50%</button><button type="button" data-value="25" aria-pressed="false">25%</button><button type="button" data-value="0" aria-pressed="false">0%</button></span><span></span></div>
+<label class="setting-row"><span>Skill Gems </span><input data-opacity="gems-overlay" type="range" min="0" max="100" value="67"><output></output></label>
+<label class="setting-row"><span>Kısayollar </span><input data-opacity="shortcuts-overlay" type="range" min="0" max="100" value="67"><output></output></label>
+<label class="setting-row"><span>Fiyat kontrolü </span><input data-opacity="price-overlay" type="range" min="0" max="100" value="67"><output></output></label>
+</details>
+<details class="settings-card">
+  <summary>Eşya fiyatı kontrolü</summary>
+<label>Oyun içi kısayol Ctrl + Alt + <select id="price-shortcut"></select></label>
+<p id="price-shortcut-status" role="status">İmleç eşyanın üstündeyken fiyat kısayoluna bas; eşya otomatik kopyalanır.</p>
+  <label>Eşya metni <textarea id="price-item" rows="5" spellcheck="false"></textarea></label>
+  <button id="quote-item" type="button">Fiyata bak</button>
+  <p id="quote-status" role="status"></p>
+  <div id="quote-trade" hidden>
+    <label>Trade’de kullanacağın özellikler <textarea id="quote-filters" rows="5" readonly></textarea></label>
+    <div id="quote-rows"></div><button id="quote-live" type="button">Canlı ilanları getir</button> <span id="quote-live-result" role="status"></span> <button id="quote-live-open" type="button" hidden>Bu aramayı Trade’de aç</button>
+    <button id="quote-copy" type="button">Kopyala</button><button id="quote-open" type="button">Resmî Trade’de ara</button>
+  </div>
+</details>
+<details class="settings-card" open><summary>Görünüm</summary>
+<label class="setting-row"><span>Renk paleti</span><select id="theme-palette"><option value="kadim">Kadim (koyu altın)</option><option value="slate">Gece mavisi</option><option value="ember">Kömür (sıcak, gece için)</option><option value="moss">Yosun (yumuşak yeşil)</option><option value="contrast">Yüksek kontrast</option></select><output></output></label>
+<label class="setting-row"><span>Yazı tipi</span><select id="theme-font"><option value="segoe">Segoe UI</option><option value="bahnschrift">Bahnschrift</option><option value="verdana">Verdana (en okunaklı)</option><option value="calibri">Calibri</option></select><output></output></label>
+<label class="setting-row"><span>Uygulama yazı boyutu</span><input id="text-app" type="range" min="12" max="22" step="1" value="16"><output></output></label>
+<label class="setting-row"><span>Overlay yazı boyutu</span><input id="text-overlay" type="range" min="11" max="24" step="1" value="15"><output></output></label>
+<label class="setting-row"><span>Uygulama saydamlığı</span><input id="opacity-app" type="range" min="40" max="100" step="5" value="100"><output></output></label>
+<button id="theme-reset" type="button">Görünümü sıfırla</button></details>
+<details class="settings-card"><summary>Dil ve ölçek</summary>
+<label>Dil <select id="language"><option value="tr">Türkçe</option><option value="en">English</option></select></label>
+<label class="setting-row"><span>Arayüz ölçeği</span><input id="ui-scale" type="range" min="70" max="160" step="5" value="100"><output></output></label></details>
+<details class="settings-card"><summary>Oyun içi overlay</summary>
+<label class="setting-row"><span>Overlay ölçeği</span><input id="overlay-scale" type="range" min="70" max="160" step="5" value="100"><output></output></label>
+<label class="setting-row"><span>Çözünürlüğe göre otomatik küçült</span><input type="checkbox" data-store="overlay-auto-scale" checked></label>
+<label class="setting-row"><span>Campaign yazısı konumu</span><select data-store="ctext-position"><option value="xpbar">XP barın üstü</option><option value="topleft">Sol üst</option><option value="free">Serbest (sürükle, daralt)</option></select><output></output></label>
+<label class="setting-row"><span>Campaign haritası boyutu</span><input type="range" data-store="size-campaign-overlay" min="50" max="200" step="10" value="100"><output></output></label><label class="setting-row"><span>Skill Gems boyutu</span><input type="range" data-store="size-gems-overlay" min="50" max="200" step="10" value="100"><output></output></label><label class="setting-row"><span>Kısayollar boyutu</span><input type="range" data-store="size-shortcuts-overlay" min="50" max="200" step="10" value="100"><output></output></label><label class="setting-row"><span>Fiyat kontrolü boyutu</span><input type="range" data-store="size-price-overlay" min="50" max="200" step="10" value="100"><output></output></label><label class="setting-row"><span>Eşya kartı boyutu</span><input type="range" data-store="size-item-card" min="50" max="200" step="10" value="100"><output></output></label><label class="setting-row"><span>Overlay menüsü boyutu</span><input type="range" data-store="size-overlay-menu" min="50" max="200" step="10" value="100"><output></output></label><label class="setting-row"><span>Campaign yazısı boyutu</span><input type="range" data-store="ctext-size" min="50" max="160" step="5" value="100"><output></output></label>
+<label class="setting-row"><span>Kompakt (opsiyonel işleri gizle)</span><input type="checkbox" data-store="ctext-compact"></label>
+<label class="setting-row"><span>Daraltılmış (yalnız bölge adı)</span><input type="checkbox" data-store="ctext-collapsed"></label>
+<p class="cl-hint">Serbest modda başlıktan tutup sürükle; çift tık daraltır, Ctrl + tekerlek boyutu değiştirir.</p>
+<small>1440p’de %100; daha küçük ekranlarda overlay’ler ve campaign yazısı orantılı küçülür.</small></details>
+<details class="settings-card" id="sound-panel"><summary>Bildirim sesleri</summary>
+<label class="setting-row"><span>Sesleri aç</span><input id="sound-enabled" type="checkbox"></label>
+<label class="setting-row"><span>Ses seviyesi</span><input id="sound-volume" type="range" min="0" max="100" step="10"><output></output></label>
+<div id="sound-styles" class="setting-row"></div><div id="sound-events"></div></details>
+<details class="settings-card"><summary>Güncelleme</summary>
+<button id="update-check" type="button">Güncellemeyi denetle</button> <button id="update-install" type="button" hidden>Güncelle ve yeniden başlat</button> <button id="update-open" type="button" hidden>Sürüm sayfasını aç</button><p id="update-status" role="status"></p></details>
+<details class="settings-card" id="debug-panel"><summary>Debug konsolu</summary>
+<button id="debug-refresh" type="button">Yenile</button><button id="debug-clear" type="button">Temizle</button>
+<pre id="debug-log" role="log"></pre></details>
+</section><section data-panel="instill" class="instill" hidden><div id="instill-root"></div></section><section data-panel="campaign" hidden><h2>Campaign bölge kaynağı</h2><input id="client-log" placeholder="Client.txt dosya yolu" aria-label="Client.txt dosya yolu"><button id="read-zone">Bölgeyi oku</button><p id="zone" role="status"></p><h2>Campaign checklist · Act 1–4</h2><input id="character" list="character-list" placeholder="Karakter adı" aria-label="Karakter adı"><datalist id="character-list"></datalist><button id="load-checklist">Göster</button><div id="checklist"></div></section><section data-panel="builds" hidden><h2>Build Planner</h2><label>Mobalytics bağlantısı <input id="mobalytics-url" type="url"></label><button id="mobalytics-import">İçe aktar</button> <label>Maxroll Planner <input id="maxroll-url" type="url" placeholder="https://maxroll.gg/poe2/planner/…"></label><button id="maxroll-import">İçe aktar</button> <label>Mobalytics dışa aktarımı (.build / .zip) <input id="build-file" type="file" accept=".json,.build,.zip"></label><div id="build-result" aria-live="polite"></div></section><section data-panel="regex" hidden><iframe id="regex-frame" title="Regex Oluşturucu" data-src="regex/index.html"></iframe></section><section data-panel="craft" hidden><iframe id="craftsim-frame" title="Craft Simülatörü" data-src="craftsim/index.html"></iframe></section></main>
+
+  </div>
+<script src="i18n-pages.js"></script><script src="i18n.js"></script><script src="economy.js"></script><script src="craft-ui.js"></script><script src="session.js"></script><script src="instill.js"></script><script src="trade.js"></script><script src="campaign-progress.js"></script><script src="checklist.js"></script></body>
+</html>

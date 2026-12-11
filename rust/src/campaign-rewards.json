@@ -1,0 +1,23 @@
+[
+  {"id": "act1:reward:beira", "act": "act1", "zone": "Clearfell", "source": "Beira of the Rotten Pack", "reward": "+10% Cold Resistance", "type": "res"},
+  {"id": "act1:reward:crowbell", "act": "act1", "zone": "Hunting Grounds", "source": "The Crowbell", "reward": "+2 Passive Skill Points", "type": "points", "points": 2},
+  {"id": "act1:reward:una", "act": "act1", "zone": "Ogham Farmlands", "source": "Una's Lute → Una", "reward": "+2 Passive Skill Points", "type": "points", "points": 2},
+  {"id": "act1:reward:king", "act": "act1", "zone": "Freythorn", "source": "The King in the Mists (ritual altar)", "reward": "+30 Spirit", "type": "spirit"},
+  {"id": "act1:reward:candlemass", "act": "act1", "zone": "Ogham Manor", "source": "Candlemass", "reward": "+20 maximum Life", "type": "life"},
+  {"id": "act2:reward:kabala", "act": "act2", "zone": "Keth", "source": "Kabala, Constrictor Queen", "reward": "+2 Passive Skill Points", "type": "points", "points": 2},
+  {"id": "act2:reward:dekhara", "act": "act2", "zone": "Deshar", "source": "Fallen Dekhara", "reward": "+2 Passive Skill Points", "type": "points", "points": 2},
+  {"id": "act2:reward:garukhan", "act": "act2", "zone": "The Spires of Deshar", "source": "Sisters of Garukhan shrine", "reward": "+10% Lightning Resistance", "type": "res"},
+  {"id": "act2:reward:relic", "act": "act2", "zone": "Valley of the Titans", "source": "Relic Altar", "reward": "+1 Charm Slot + 30% Charm Charges / Duration seçimi", "type": "choice"},
+  {"id": "act2:reward:sekhemas", "act": "act2", "zone": "Trial of the Sekhemas", "source": "Trial of the Sekhemas", "reward": "1. Ascendancy (2 puan)", "type": "ascend"},
+  {"id": "act3:reward:silverfist", "act": "act3", "zone": "Jungle Ruins", "source": "Mighty Silverfist", "reward": "+2 Passive Skill Points", "type": "points", "points": 2},
+  {"id": "act3:reward:ignagduk", "act": "act3", "zone": "The Azak Bog", "source": "Ignagduk, the Bog Witch", "reward": "+30 Spirit", "type": "spirit"},
+  {"id": "act3:reward:blackjaw", "act": "act3", "zone": "Jiquani's Machinarium", "source": "Blackjaw, the Remnant", "reward": "+10% Fire Resistance", "type": "res"},
+  {"id": "act3:reward:servi", "act": "act3", "zone": "The Venom Crypts", "source": "Servi", "reward": "Stun Threshold / Ailment Threshold / Mana Regeneration seçimi", "type": "choice"},
+  {"id": "act3:reward:chaos", "act": "act3", "zone": "The Trial of Chaos", "source": "Xyclucian → Trial of Chaos", "reward": "2. Ascendancy (2 puan)", "type": "ascend"},
+  {"id": "act3:reward:aggorat", "act": "act3", "zone": "Aggorat", "source": "Sacrificial Altar", "reward": "+2 Passive Skill Points", "type": "points", "points": 2},
+  {"id": "act4:reward:kaimana", "act": "act4", "zone": "Whakapanu Island", "source": "Shark Fin → Kaimana", "reward": "Uncut Gem + Tukuama blessing seçimi", "type": "choice"},
+  {"id": "act4:reward:yama", "act": "act4", "zone": "Halls of the Dead", "source": "Trial of Ngakanu · Yama the White", "reward": "Tattoo seçimi (+5% resist ya da +5 attribute)", "type": "choice"},
+  {"id": "act4:reward:hinekora", "act": "act4", "zone": "Eye of Hinekora", "source": "Silent Hall altar → Navali", "reward": "+5% maximum Mana", "type": "mana"},
+  {"id": "act4:reward:ancestors", "act": "act4", "zone": "Trial of the Ancestors", "source": "Navali + Hinekora", "reward": "+2 Passive Skill Points", "type": "points", "points": 2},
+  {"id": "act4:reward:journey", "act": "act4", "zone": "Journey's End", "source": "Omniphobia → Tujen", "reward": "+2 Passive Skill Points", "type": "points", "points": 2}
+]

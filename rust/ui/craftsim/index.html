@@ -1,0 +1,304 @@
+<!doctype html>
+<html data-exile-theme="tool" lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://cdn.poe2db.tw; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost">
+<title>Craft Simülatörü</title>
+<style>
+  html, body { background: var(--exile-field, #0d0c0b); }
+  .app-bar { position: fixed; top: 0; left: 0; right: 0; height: 36px; z-index: 1000; display: flex; align-items: center; gap: 10px; padding-left: 14px;
+    background: linear-gradient(180deg, #0f0c0f, #0a0b0f); border-bottom: 1px solid #2c262c; -webkit-app-region: drag; font: 700 13px/1 'Cinzel', serif; letter-spacing: .06em; color: #f3dcaa; }
+  .app-bar i { width: 9px; height: 9px; background: #c81d33; transform: rotate(45deg); box-shadow: 0 0 8px rgba(200,29,51,.5); }
+  .app-bar b { color: #c81d33; }
+  .app-bar span { font: 600 11px/1 'Barlow Condensed', sans-serif; letter-spacing: .2em; text-transform: uppercase; color: #6f665f; padding-left: 10px; border-left: 1px solid #3e343b; }
+  /* sitenin üst menüsü için bıraktığı 68 px ve bölüm boşluğu uygulamada gerekmez */
+  #view { padding-top: 46px !important; }
+  .cf-simw { padding-top: 0 !important; }
+  .boot { padding: 80px 24px; text-align: center; color: #a59a8f; font: 15px 'Barlow', sans-serif; }
+  .boot b { color: #e2564f; }
+  /* uygulama penceresinde sitenin sayfa başlığı gerekmez: yalnız mod seçimi kalır */
+  /* uygulamada yalnız Simülatör: üstteki mod çubuğu ve açıklaması gizli */
+  .cf-hero { display: none !important; }
+  .cf-hero .crumbs, .cf-hero .kicker, .cf-hero .tl-title, .cf-hero .tl-sub, .cf-hero .cf-steps, .cf-hero .pn-art, .cf-hero .up-shade, .cf-hero .pn-embers, .cf-hero .hero-frieze { display: none !important; }
+  .cf-hero .cf-modes { margin-top: 0 !important; }
+  .cf-hero .wrap, .cf-hero .tl-hero-in { min-height: 0 !important; padding-top: 0 !important; padding-bottom: 0 !important; }
+  .cf-sec { padding-top: 14px !important; margin-top: 0 !important; }
+  .app-disc { text-align: center; padding: 18px 12px 26px; font: 11px 'Barlow', sans-serif; color: #6f665f; }
+  /* oyundan alınan eşya: üstte eşya görseli, adı, Shift+F9 ipucu ve ticaret fiyatı. Eşya türü/temel eşya seçimi "Elle seç" ile açılır */
+  body:not(.pg-manual) .csm-top { display: none !important; }
+  .pg { display: grid; grid-template-columns: auto minmax(0, 1fr) minmax(320px, 440px); gap: 18px; align-items: stretch; margin: 0 0 14px; padding: 14px 16px;
+    background: linear-gradient(180deg, rgba(28,22,26,.96), rgba(14,11,14,.96)); border: 1px solid #3e343b; box-shadow: inset 0 1px 0 rgba(255,255,255,.03); font-family: 'Barlow', sans-serif; }
+  .pg-img { width: 92px; height: 120px; display: grid; place-items: center; background: radial-gradient(circle at 50% 40%, rgba(217,178,111,.12), rgba(0,0,0,.45)); border: 1px solid #4a3d33; }
+  .pg-img img { max-width: 84px; max-height: 112px; object-fit: contain; filter: drop-shadow(0 4px 10px rgba(0,0,0,.6)); }
+  .pg-tx { display: grid; align-content: center; gap: 5px; min-width: 0; }
+  .pg-tx .k { font: 600 11px/1 'Barlow Condensed', sans-serif; letter-spacing: .2em; text-transform: uppercase; color: #8f7140; }
+  .pg-tx b { font: 700 22px/1.15 'Cinzel', serif; color: #f3dcaa; }
+  .pg-tx b.r-rare { color: #ffe36a; } .pg-tx b.r-magic { color: #8fb6ff; } .pg-tx b.r-normal { color: #e6dfd6; }
+  .pg-tx .s { color: #a59a8f; font-size: 14px; }
+  .pg-tx .hint { color: #8a8079; font-size: 13.5px; }
+  .pg-tx kbd { font: 600 12px 'Barlow Condensed', sans-serif; padding: 2px 6px; border: 1px solid #5a4b40; border-bottom-width: 2px; background: #1b1518; color: #f3dcaa; }
+  .pg-tx .lnk { background: none; border: 0; padding: 0; color: #d9b26f; font: 600 13px 'Barlow', sans-serif; cursor: pointer; text-align: left; width: max-content; }
+  .pg-tx .lnk:hover { color: #f3dcaa; text-decoration: underline; }
+  .pg-price { display: grid; gap: 8px; align-content: start; padding: 10px 12px; border: 1px solid #3e343b; background: rgba(0,0,0,.25); }
+  .pg-price header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .pg-price header span { font: 600 11px/1 'Barlow Condensed', sans-serif; letter-spacing: .2em; text-transform: uppercase; color: #8f7140; }
+  .pg-go.btn { margin: 0 12px 0 0; flex: none; }
+  .pg { overflow: visible; position: relative; box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 18px 40px rgba(0,0,0,.45); }
+  .pg::before { content: ""; position: absolute; left: 12px; right: 12px; top: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(217,178,111,.55), transparent); }
+  body { background: radial-gradient(ellipse at 70% 0%, rgb(255 255 255 / .04), transparent 55%), var(--exile-field, #0d0c0b) !important; }
+  .pg-val { display: flex; gap: 18px; flex-wrap: wrap; }
+  .pg-val div { display: grid; gap: 2px; }
+  .pg-val small { font: 600 11px 'Barlow Condensed', sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #8a8079; }
+  .pg-val strong { font: 700 22px/1.1 'Barlow Condensed', sans-serif; color: #f3dcaa; }
+  .pg-val em { font-style: normal; font-size: 12.5px; color: #8a8079; }
+  .pg-msg { font-size: 13px; color: #a59a8f; line-height: 1.4; }
+  .pg-msg.err { color: #ff8f7f; }
+  .pg-list { display: flex; flex-wrap: wrap; gap: 6px; font: 600 12.5px 'Barlow Condensed', sans-serif; color: #c9bfb4; }
+  .pg-list span { padding: 2px 7px; border: 1px solid #3e343b; background: rgba(255,255,255,.02); }
+  .pg-open { background: none; border: 0; padding: 0; color: #d9b26f; font: 600 12.5px 'Barlow', sans-serif; cursor: pointer; text-align: left; }
+  .pg-open:hover { text-decoration: underline; }
+</style>
+<script>
+(() => {
+  // Ana uygulamadaki renk paleti (theme.css) craft sayfasına da uygulanır.
+  const MAP = { '--exile-bg': '--bg', '--exile-surface': '--surface', '--exile-header': '--raised', '--exile-field': '--bg-deep', '--exile-edge': '--edge-strong',
+    '--exile-text': '--text', '--exile-muted': '--muted', '--exile-accent': '--accent', '--exile-hover': '--hover', '--exile-positive': '--good',
+    '--exile-negative': '--bad', '--exile-gold': '--gold', '--exile-gold-edge': '--gold-edge' };
+  let css = '';
+  const apply = () => {
+    const theme = localStorage.getItem('theme') || 'kadim';
+    const block = css.match(new RegExp('\\[data-theme="' + theme + '"\\]\\s*\\{([^}]*)\\}'))?.[1] ?? '';
+    for (const [to, from] of Object.entries(MAP)) {
+      const value = block.match(new RegExp(from + ':\\s*([^;]+);'))?.[1];
+      if (value) document.documentElement.style.setProperty(to, value.trim());
+    }
+  };
+  fetch('../theme.css').then(r => r.text()).then(text => { css = text; apply(); }).catch(() => {});
+  window.addEventListener('storage', event => { if (event.key === 'theme') apply(); });
+})();
+</script>
+<style data-exile-styles>:root[data-exile-theme] {
+  color-scheme: dark;
+  --exile-font: var(--theme-font, 'Segoe UI', system-ui, sans-serif);
+  --exile-bg: #151311;
+  --exile-surface: #1d1b19;
+  --exile-header: #2a2724;
+  --exile-field: #0d0c0b;
+  --exile-edge: #4a443c;
+  --exile-text: #ece4d6;
+  --exile-muted: #bdb3a3;
+  --exile-accent: #c9a36a;
+  --exile-hover: #36322e;
+  --exile-positive: #8fca7a;
+  --exile-negative: #e0705f;
+  --f-body: var(--exile-font);
+  --f-head: var(--exile-font);
+  --f-display: var(--exile-font);
+  --bg: var(--exile-bg);
+  --bg1: var(--exile-field);
+  --bg2: var(--exile-surface);
+  --stone: var(--exile-surface);
+  --stone2: var(--exile-header);
+  --stone3: var(--exile-hover);
+  --edge: var(--exile-edge);
+  --edge2: var(--exile-edge);
+  --text: var(--exile-text);
+  --muted: var(--exile-muted);
+  --dim: var(--exile-muted);
+  --gold: var(--exile-accent);
+  --gold2: var(--exile-gold, #e2c595);
+  --gold3: var(--exile-gold-edge, #6f5a3a);
+  --ember: var(--exile-accent);
+  --ember-glow: transparent;
+  --up: var(--exile-positive);
+  --down: var(--exile-negative);
+  scrollbar-color: var(--exile-edge) var(--exile-field);
+}
+
+:root[data-exile-theme] body {
+  color: var(--exile-text);
+  font-family: var(--exile-font);
+  text-shadow: none;
+}
+:root[data-exile-theme] body :where(*):not(pre, code, kbd, samp) {
+  font-family: var(--exile-font) !important;
+}
+:root[data-exile-theme] :where(a, button, input, select, summary, textarea):focus-visible {
+  outline: 2px solid var(--exile-accent);
+  outline-offset: 2px;
+}
+:root[data-exile-theme] :where(input, select, textarea) {
+  accent-color: var(--exile-accent);
+}
+
+:root[data-exile-theme="app"] :is(body, .main, .main:has(.home-dashboard)) {
+  --text: var(--exile-text);
+  --muted: var(--exile-muted);
+  --dim: var(--exile-muted);
+  --edge: var(--exile-edge);
+  --edge2: var(--exile-edge);
+  --bg1: var(--exile-field);
+  --stone: var(--exile-surface);
+  --stone2: var(--exile-header);
+  --gold: var(--exile-accent);
+  --gold2: var(--exile-gold, #e2c595);
+  background: var(--exile-bg);
+}
+:root[data-exile-theme="app"] :is(.titlebar, .side) {
+  background: var(--exile-field);
+  border-color: var(--exile-edge);
+}
+:root[data-exile-theme="app"] .side a:is(.on, :hover) {
+  color: var(--exile-text);
+  background: var(--exile-hover);
+}
+:root[data-exile-theme="app"] .side a.on::before {
+  background: var(--exile-accent);
+}
+:root[data-exile-theme="app"] .main :is(.panel, .table-panel, .build-gear-tooltip) {
+  background: var(--exile-surface);
+  border-color: var(--exile-edge);
+}
+:root[data-exile-theme="app"] .main :is(.panel-h, .tbl th) {
+  background: var(--exile-header);
+}
+:root[data-exile-theme="app"] .main :is(.panel-h h2, .cap, .tbl th) {
+  letter-spacing: .01em;
+}
+:root[data-exile-theme="app"] .main :is(.btn, .hotkey):not(.danger) {
+  background: var(--exile-header);
+  border-color: var(--exile-edge);
+  color: var(--exile-text);
+  box-shadow: none;
+  clip-path: none;
+}
+:root[data-exile-theme="app"] .main :is(.btn, .hotkey):not(.danger):hover {
+  background: var(--exile-hover);
+}
+
+:root[data-exile-theme="tool"] :is(body,.app-bar) {
+  background: var(--exile-bg);
+  border-color: var(--exile-edge);
+}
+:root[data-exile-theme="tool"] body {
+  --craft-bg: var(--exile-bg);
+  --craft-panel: var(--exile-surface);
+  --craft-raised: var(--exile-header);
+  --craft-edge: var(--exile-edge);
+  --craft-muted: var(--exile-muted);
+  --craft-accent: var(--exile-accent);
+}
+:root[data-exile-theme="tool"] :is(.bar, .app-bar, .btn) {
+  background: var(--exile-header);
+  border-color: var(--exile-edge);
+}
+:root[data-exile-theme="tool"] :is(.panel,.doc,.pg,.pg-price,.csm-box) {
+  background: var(--exile-surface);
+  border-color: var(--exile-edge);
+}
+
+:root[data-exile-theme="overlay"] :is(.box, .frame, .panel, .wrap > main) {
+  background: var(--exile-surface);
+  border: 1px solid var(--exile-edge);
+  border-radius: 7px;
+  clip-path: none;
+  box-shadow: none;
+  text-shadow: none;
+}
+:root[data-exile-theme="overlay"] :is(.hd,.tb,.bar,main > header) {
+  background: var(--exile-header);
+  border-color: var(--exile-edge);
+  text-shadow: none;
+}
+:root[data-exile-theme="overlay"] :is(.hd,.tb,.bar) { border-radius: 6px 6px 0 0; }
+:root[data-exile-theme="overlay"] .hd::before { box-shadow: none; }
+:root[data-exile-theme="overlay"] .hd::after { background: var(--exile-edge); }
+:root[data-exile-theme="overlay"] :is(.hd b, .bar h1, .kind, .tb, .tab span) {
+  letter-spacing: .015em;
+  text-transform: none;
+}
+:root[data-exile-theme="overlay"] :is(.tab, .go, .tbb, .pin, .scale-tools button, #toggle) {
+  background: var(--exile-header);
+  border-color: var(--exile-edge);
+  color: var(--exile-text);
+  box-shadow: none;
+  text-shadow: none;
+}
+:root[data-exile-theme="overlay"] :is(.tab.hot,.tab.on,.go:hover,.tbb.hot,.pin:hover,.box:hover .arr) {
+  background: var(--exile-hover);
+  border-color: var(--exile-accent);
+  box-shadow: none;
+}
+:root[data-exile-theme="overlay"] :is(.warnband.bad, .mod.danger .t span) {
+  background: #522f37;
+  color: #ffe0e0;
+  box-shadow: none;
+}
+:root[data-exile-theme="overlay"] :is(.pc-filter-choice, .mod.pick, .lims input, .pc-summary > span) {
+  background: var(--exile-field);
+  border-color: var(--exile-edge);
+}
+:root[data-exile-theme="overlay"] .mod.pick.on { background: var(--exile-hover); }
+:root[data-exile-theme="overlay"] body:has(#clock) > main {
+  background: var(--exile-surface);
+  border-color: var(--exile-edge);
+}
+:root[data-exile-theme="overlay"] body:has(#clock) header {
+  background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-exile-theme] *, :root[data-exile-theme] *::before, :root[data-exile-theme] *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
+</head>
+<body class="pg-manual">
+  <div class="app-bar"><img id="desk-icon" width="21" height="21" alt="">Exile Desk<span>Craft Simülatörü</span></div>
+  <main id="view"><div class="boot">Simülatör yükleniyor…</div></main>
+  <div class="app-disc" lang="en">Bazı mod ağırlıkları tahminidir (kaynak veride eksik) · This product isn't affiliated with or endorsed by Grinding Gear Games in any way.</div>
+  <script>if(localStorage.getItem("language")==="en"){document.title="Craft Simulator";document.querySelector(".app-bar span").textContent="Craft Simulator";document.querySelector(".app-disc").textContent="Some modifier weights are estimates (missing in source data) · This product is not affiliated with or endorsed by Grinding Gear Games in any way.";}</script>
+<script type="module">
+  // yerel klasör (base etiketi yerel dosyaları etkilemesin diye adresler tam yazılır)
+  const here = location.href.replace(/[#?].*$/, '').replace(/[^/]*$/, '');
+  document.getElementById('desk-icon').src = new URL('icon.png', here).href;
+  await Promise.all(['fonts', 'main', 'panel', 'economy', 'tierlist', 'lootfilter', 'craft'].map((n) => new Promise((res) => {
+    const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = here + 'css/' + n + '.css'; l.onload = l.onerror = res; document.head.append(l);
+  })));
+  // uygulama dili: sözlük ve çeviri katmanı (simülatörün kendi dili 'wp.lang' de buna göre ayarlanır)
+  try { localStorage.setItem('wp.lang', localStorage.getItem('language') === 'en' ? 'en' : 'tr'); } catch {}
+  // sitenin /data dosyaları uygulamanın önbelleğinden gelir (doğrudan ağ isteği yok)
+  const DATA = 'exile-craft-data:';
+  const nativeFetch = window.fetch.bind(window);
+  window.fetch = async (u, o) => {
+    const s = String(u && u.url ? u.url : u);
+    if (s.startsWith(DATA)) {
+      const n = s.slice(DATA.length).split('?')[0];
+      if (!/^[a-z0-9_-]+\.json$/.test(n)) return new Response('{}', { status: 404 });
+      const txt = (await (await nativeFetch(here + 'data/' + n)).text()).replace(/\[(?:[A-Za-z][^\]\[|"]*\|)?([A-Za-z][^\]\[|"]*)\]/g, '$1');
+      return new Response(txt, { status: 200, headers: { 'Content-Type': 'application/json' } });
+    }
+    return nativeFetch(u, o);
+  };
+  const view = document.getElementById('view');
+  try {
+    const ui = await import(here + 'js/ui.js');
+    const { craftPage } = await import(here + 'js/craft.js');
+    const RUNE = '<svg class="rn" viewBox="0 0 24 24"><path d="M12 2 20 12 12 22 4 12Z M12 7v10 M8.5 12h7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>';
+    const x = {
+      me: null, esc: ui.esc, toast: ui.toast, modal: ui.modal, IMG: 'assets/site/', RUNE, embers: null, seq: () => 1,
+      loading: () => '<div class="loading-row"><span class="spin"></span>Yükleniyor…</div>',
+      errorBox: (e) => `<div class="err-box"><b>Bir sorun oluştu</b><p>${ui.esc(e.message)}</p></div>`,
+      economy: async () => { const T = window.__TAURI__ || window.parent.__TAURI__; return (await T.core.invoke('load_economy', { league: null, force: false })).snapshot; }
+    };
+    await craftPage(view, x, 1);
+  } catch (e) {
+    view.innerHTML = `<div class="boot"><b>Simülatör açılamadı.</b><br>${String(e && e.message || e)}</div>`;
+  }
+
+  // ---- Exile Desk uygulaması: oyundan alınan eşya ve ticaret fiyatı ----
+</script>
+</body>
+</html>

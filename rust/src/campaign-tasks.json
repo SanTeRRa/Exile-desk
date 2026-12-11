@@ -1,0 +1,2251 @@
+[
+  {
+    "id": "act1:G1_1:visited",
+    "label": "The Riverbank · Bölgeye ulaştım",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_1:main",
+    "label": "The Riverbank · The Bloated Miller’ı yen ve Clearfell Encampment’a gir.",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_1:note:0",
+    "label": "The Riverbank · Bölgenin çıkışı kasabaya açılır (Clearfell Encampment).",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_town:visited",
+    "label": "Clearfell Encampment · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "Clearfell Encampment · Reached the area"
+  },
+  {
+    "id": "act1:G1_town:main:0",
+    "label": "Clearfell Encampment · Renly ile konuş → Clearfell'e git",
+    "en": "Clearfell Encampment · Speak to Renly → Go to Clearfell",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_town:main:1",
+    "label": "Clearfell Encampment · The Red Vale sonrası: Renly ile konuş → The Grelwood'a dön",
+    "en": "Clearfell Encampment · After The Red Vale: Speak to Renly → Return to The Grelwood",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_2:visited",
+    "label": "Clearfell · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "Clearfell · Reached the area"
+  },
+  {
+    "id": "act1:G1_2:side:0",
+    "label": "Clearfell · Beira'yı öldür — +10% Cold Resistance",
+    "en": "Clearfell · Kill Beira — +10% Cold Resistance",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_2:side:1",
+    "label": "Clearfell · Mud Burrow'u temizle — Support Gem (1)",
+    "en": "Clearfell · Clear Mud Burrow — Support Gem (1)",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_2:side:2",
+    "label": "Clearfell · Kamp alanını ara — Skill Gem (1)",
+    "en": "Clearfell · Search for Campsite — Skill Gem (1)",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_2:main:3",
+    "label": "Clearfell · The Grelwood'a git",
+    "en": "Clearfell · Go to The Grelwood",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_3:visited",
+    "label": "Mud Burrow · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "Mud Burrow · Reached the area"
+  },
+  {
+    "id": "act1:G1_3:note:0",
+    "label": "Mud Burrow · Ödül istemiyorsan atla",
+    "en": "Mud Burrow · Skip unless you want rewards",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_3:side:0",
+    "label": "Mud Burrow · Devourer'ı öldür — Support Gem (1)",
+    "en": "Mud Burrow · Kill Devourer — Support Gem (1)",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_4:visited",
+    "label": "The Grelwood · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "The Grelwood · Reached the area"
+  },
+  {
+    "id": "act1:G1_4:side:0",
+    "label": "The Grelwood · Brambleghast'ı öldür — Skill Gem (1)",
+    "en": "The Grelwood · Kill Brambleghast — Skill Gem (1)",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_4:side:1",
+    "label": "The Grelwood · Forgotten Witch'i öldür — Support Gem (1)",
+    "en": "The Grelwood · Kill Forgotten Witch — Support Gem (1)",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_4:main:2",
+    "label": "The Grelwood · The Red Vale'e git",
+    "en": "The Grelwood · Go to The Red Vale",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_4:main:3",
+    "label": "The Grelwood · The Red Vale sonrası: Tree of Souls'a git → Runed Spikes'ı yerleştir",
+    "en": "The Grelwood · After The Red Vale: Visit Tree of Souls → Place Runed Spikes",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_4:main:4",
+    "label": "The Grelwood · The Red Vale sonrası: The Grim Tangle'a git",
+    "en": "The Grelwood · After The Red Vale: Go to The Grim Tangle",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_5:visited",
+    "label": "The Red Vale · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "The Red Vale · Reached the area"
+  },
+  {
+    "id": "act1:G1_5:main:0",
+    "label": "The Red Vale · 3 Obelisk of Rust'ı etkinleştir",
+    "en": "The Red Vale · Activate 3 Obelisks of Rust",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_5:main:1",
+    "label": "The Red Vale · Rust King'i öldür",
+    "en": "The Red Vale · Kill Rust King",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_5:main:2",
+    "label": "The Red Vale · Kasabaya dön",
+    "en": "The Red Vale · Return to town",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_6:visited",
+    "label": "The Grim Tangle · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "The Grim Tangle · Reached the area"
+  },
+  {
+    "id": "act1:G1_6:side:0",
+    "label": "The Grim Tangle · Ervig'i öldür — Support Gem (1)",
+    "en": "The Grim Tangle · Kill Ervig — Support Gem (1)",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_6:main:1",
+    "label": "The Grim Tangle · Cemetery of the Eternals'a git",
+    "en": "The Grim Tangle · Go to Cemetery of the Eternals",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_7:visited",
+    "label": "Cemetery of the Eternals · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "Cemetery of the Eternals · Reached the area"
+  },
+  {
+    "id": "act1:G1_7:side:0",
+    "label": "Cemetery of the Eternals · Kenarlarda Ancient Ruins'i ara — Iron Ring ya da Lazuli Ring",
+    "en": "Cemetery of the Eternals · Search edges for Ancient Ruins — Iron Ring or Lazuli Ring",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_7:main:1",
+    "label": "Cemetery of the Eternals · Mausoleum of the Praetor ve Tomb of the Consort'u temizle",
+    "en": "Cemetery of the Eternals · Clear Mausoleum of the Praetor and Tomb of the Consort",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_7:main:2",
+    "label": "Cemetery of the Eternals · Lachlann'ı öldür",
+    "en": "Cemetery of the Eternals · Kill Lachlann",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_7:main:3",
+    "label": "Cemetery of the Eternals · Hunting Grounds'a git",
+    "en": "Cemetery of the Eternals · Go to Hunting Grounds",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_8:visited",
+    "label": "Mausoleum of the Praetor · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "Mausoleum of the Praetor · Reached the area"
+  },
+  {
+    "id": "act1:G1_8:main:0",
+    "label": "Mausoleum of the Praetor · Draven'ı öldür",
+    "en": "Mausoleum of the Praetor · Kill Draven",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_8:main:1",
+    "label": "Mausoleum of the Praetor · Cemetery of the Eternals'a dön",
+    "en": "Mausoleum of the Praetor · Return to Cemetery of the Eternals",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_9:visited",
+    "label": "Tomb of the Consort · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "Tomb of the Consort · Reached the area"
+  },
+  {
+    "id": "act1:G1_9:side:0",
+    "label": "Tomb of the Consort · Haunted Treasure'ı ara — Support Gem (1)",
+    "en": "Tomb of the Consort · Search for Haunted Treasure — Support Gem (1)",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_9:main:1",
+    "label": "Tomb of the Consort · Asinia'yı öldür",
+    "en": "Tomb of the Consort · Kill Asinia",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_9:main:2",
+    "label": "Tomb of the Consort · Cemetery of the Eternals'a dön",
+    "en": "Tomb of the Consort · Return to Cemetery of the Eternals",
+    "act": "act1"
+  },
+  {
+    "id": "act1:cemeteryReturn:side:0",
+    "label": "Cemetery of the Eternals · Kenarlarda Ancient Ruins'i ara — Iron Ring ya da Lazuli Ring",
+    "en": "Cemetery of the Eternals · Search edges for Ancient Ruins — Iron Ring or Lazuli Ring",
+    "act": "act1"
+  },
+  {
+    "id": "act1:cemeteryReturn:main:1",
+    "label": "Cemetery of the Eternals · Mausoleum of the Praetor ve Tomb of the Consort'u temizle",
+    "en": "Cemetery of the Eternals · Clear Mausoleum of the Praetor and Tomb of the Consort",
+    "act": "act1"
+  },
+  {
+    "id": "act1:cemeteryReturn:main:2",
+    "label": "Cemetery of the Eternals · Lachlann'ı öldür",
+    "en": "Cemetery of the Eternals · Kill Lachlann",
+    "act": "act1"
+  },
+  {
+    "id": "act1:cemeteryReturn:main:3",
+    "label": "Cemetery of the Eternals · Hunting Grounds'a git",
+    "en": "Cemetery of the Eternals · Go to Hunting Grounds",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_11:visited",
+    "label": "Hunting Grounds · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "Hunting Grounds · Reached the area"
+  },
+  {
+    "id": "act1:G1_11:side:0",
+    "label": "Hunting Grounds · Crowbell'i öldür — 2 pasif puan",
+    "en": "Hunting Grounds · Kill Crowbell — 2 Passives",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_11:side:1",
+    "label": "Hunting Grounds · Kenarlarda Dryadic Ritual'ı ara — Support Gem (1)",
+    "en": "Hunting Grounds · Search edges for Dryadic Ritual — Support Gem (1)",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_11:main:2",
+    "label": "Hunting Grounds · Freythorn'a git",
+    "en": "Hunting Grounds · Go to Freythorn",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_11:main:3",
+    "label": "Hunting Grounds · Freythorn sonrası: Ogham Farmlands'e git",
+    "en": "Hunting Grounds · After Freythorn: Go to Ogham Farmlands",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_12:visited",
+    "label": "Freythorn · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "Freythorn · Reached the area"
+  },
+  {
+    "id": "act1:G1_12:main:0",
+    "label": "Freythorn · 3 Ritual Altar'ı etkinleştir",
+    "en": "Freythorn · Activate 3 Ritual Altars",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_12:main:1",
+    "label": "Freythorn · King in the Mists'i öldür — +30 Spirit, Spirit Gem (4)",
+    "en": "Freythorn · Kill King in the Mists — +30 Spirit, Spirit Gem (4)",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_12:main:2",
+    "label": "Freythorn · Hunting Grounds'a dön",
+    "en": "Freythorn · Return to Hunting Grounds",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_13_1:visited",
+    "label": "Ogham Farmlands · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "Ogham Farmlands · Reached the area"
+  },
+  {
+    "id": "act1:G1_13_1:note:0",
+    "label": "Ogham Farmlands · Önce Freythorn'u bitir",
+    "en": "Ogham Farmlands · Complete Freythorn first",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_13_1:side:0",
+    "label": "Ogham Farmlands · Lost Lute'u ara — 2 pasif puan",
+    "en": "Ogham Farmlands · Search for Lost Lute — 2 Passives",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_13_1:main:1",
+    "label": "Ogham Farmlands · Ogham Village'a git",
+    "en": "Ogham Farmlands · Go to Ogham Village",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_13_2:visited",
+    "label": "Ogham Village · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "Ogham Village · Reached the area"
+  },
+  {
+    "id": "act1:G1_13_2:side:0",
+    "label": "Ogham Village · Smithing Tools'u ara — Salvage Bench açılır, Artificer's Orb, Blank Rune",
+    "en": "Ogham Village · Search for Smithing Tools — Unlocks Salvage Bench, Artificer's Orb, Blank Rune",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_13_2:main:1",
+    "label": "Ogham Village · Executioner'ı öldür",
+    "en": "Ogham Village · Kill Executioner",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_13_2:main:2",
+    "label": "Ogham Village · The Manor Ramparts'a git",
+    "en": "Ogham Village · Go to The Manor Ramparts",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_14:visited",
+    "label": "The Manor Ramparts · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "The Manor Ramparts · Reached the area"
+  },
+  {
+    "id": "act1:G1_14:side:0",
+    "label": "The Manor Ramparts · Kasabaya dön → Leitis ile konuş — Skill Gem (5)",
+    "en": "The Manor Ramparts · Return to town → Speak to Leitis — Skill Gem (5)",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_14:side:1",
+    "label": "The Manor Ramparts · Kenarlarda Gallows'u ara — Support Gem (1)",
+    "en": "The Manor Ramparts · Search edges for Gallows — Support Gem (1)",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_14:main:2",
+    "label": "The Manor Ramparts · Ogham Manor'a git",
+    "en": "The Manor Ramparts · Go to Ogham Manor",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_15:visited",
+    "label": "Ogham Manor · Bölgeye ulaştım",
+    "act": "act1",
+    "en": "Ogham Manor · Reached the area"
+  },
+  {
+    "id": "act1:G1_15:side:0",
+    "label": "Ogham Manor · Candlemass'ı öldür (ilk kat) — +20 to Maximum Life",
+    "en": "Ogham Manor · Kill Candlemass (first floor) — +20 to Maximum Life",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_15:main:1",
+    "label": "Ogham Manor · Count Geonor'u öldür",
+    "en": "Ogham Manor · Kill Count Geonor",
+    "act": "act1"
+  },
+  {
+    "id": "act1:G1_15:main:2",
+    "label": "Ogham Manor · Kasabaya dön → Hooded One ile konuş",
+    "en": "Ogham Manor · Return to town → Speak to Hooded One",
+    "act": "act1"
+  },
+  {
+    "id": "act1:ExpeditionSubArea_Kalguur_Act1:visited",
+    "label": "Lost Catacombs · Bölgeye ulaştım",
+    "act": "act1"
+  },
+  {
+    "id": "act1:ExpeditionSubArea_Kalguur_Act1:note:0",
+    "label": "Lost Catacombs · İsteğe bağlı Expedition bölgesi.",
+    "act": "act1"
+  },
+  {
+    "id": "act1:ExpeditionSubArea_Kalguur_Act1:note:1",
+    "label": "Lost Catacombs · Çıkmaz bölge; işin bitince kasabaya dön (Clearfell Encampment).",
+    "act": "act1"
+  },
+  {
+    "id": "act2:G2_1:visited",
+    "label": "Vastiri Outskirts · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "Vastiri Outskirts · Reached the area"
+  },
+  {
+    "id": "act2:G2_1:main:0",
+    "label": "Vastiri Outskirts · Rathbreaker'ı öldür — Skill Gem (5)",
+    "en": "Vastiri Outskirts · Kill Rathbreaker — Skill Gem (5)",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_1:main:1",
+    "label": "Vastiri Outskirts · Kampa dön → Zarka ile konuş",
+    "en": "Vastiri Outskirts · Return to Camp → Speak to Zarka",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_1:main:2",
+    "label": "Vastiri Outskirts · The Ardura Caravan'a gir",
+    "en": "Vastiri Outskirts · Enter The Ardura Caravan",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_town:visited",
+    "label": "The Ardura Caravan · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "The Ardura Caravan · Reached the area"
+  },
+  {
+    "id": "act2:G2_town:note:0",
+    "label": "The Ardura Caravan · Rota 1: Mawdun Quarry → Mawdun Mine",
+    "en": "The Ardura Caravan · Route 1: Mawdun Quarry → Mawdun Mine",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_town:note:1",
+    "label": "The Ardura Caravan · Rota 2: Traitor's Passage → The Halani Gates",
+    "en": "The Ardura Caravan · Route 2: Traitor's Passage → The Halani Gates",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_town:note:2",
+    "label": "The Ardura Caravan · Rota 3: Mastodon Badlands → The Bone Pits",
+    "en": "The Ardura Caravan · Route 3: Mastodon Badlands → The Bone Pits",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_town:note:3",
+    "label": "The Ardura Caravan · Rota 4: Keth → Buried Shrines",
+    "en": "The Ardura Caravan · Route 4: Keth → Buried Shrines",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_town:note:4",
+    "label": "The Ardura Caravan · Rota 5: Valley of the Titans → The Titan Grotto",
+    "en": "The Ardura Caravan · Route 5: Valley of the Titans → The Titan Grotto",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_town:note:5",
+    "label": "The Ardura Caravan · Rota 6: Deshar → The Spires of Deshar",
+    "en": "The Ardura Caravan · Route 6: Deshar → The Spires of Deshar",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_town:note:6",
+    "label": "The Ardura Caravan · Rota 7: Dreadnought → Sandswept Marsh",
+    "en": "The Ardura Caravan · Route 7: Dreadnought → Sandswept Marsh",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_10_1:visited",
+    "label": "Mawdun Quarry · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "Mawdun Quarry · Reached the area"
+  },
+  {
+    "id": "act2:G2_10_1:side:0",
+    "label": "Mawdun Quarry · Faridun War Cache'i ara — Artificer's Orb",
+    "en": "Mawdun Quarry · Search for Faridun War Cache — Artificer's Orb",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_10_1:main:1",
+    "label": "Mawdun Quarry · Mawdun Mine'a git",
+    "en": "Mawdun Quarry · Go to Mawdun Mine",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_10_2:visited",
+    "label": "Mawdun Mine · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "Mawdun Mine · Reached the area"
+  },
+  {
+    "id": "act2:G2_10_2:main:0",
+    "label": "Mawdun Mine · Rudja'yı öldür",
+    "en": "Mawdun Mine · Kill Rudja",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_10_2:main:1",
+    "label": "Mawdun Mine · Risu'yu kurtar",
+    "en": "Mawdun Mine · Free Risu",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_10_2:main:2",
+    "label": "Mawdun Mine · The Ardura Caravan'a dön → Risu ile konuş",
+    "en": "Mawdun Mine · Return to The Ardura Caravan → Speak to Risu",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_2:visited",
+    "label": "Traitor's Passage · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "Traitor's Passage · Reached the area"
+  },
+  {
+    "id": "act2:G2_2:side:0",
+    "label": "Traitor's Passage · Balbala'yı öldür — Djinn Barya",
+    "en": "Traitor's Passage · Kill Balbala — Djinn Barya",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_2:main:1",
+    "label": "Traitor's Passage · The Halani Gates'e git",
+    "en": "Traitor's Passage · Go to The Halani Gates",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_3:visited",
+    "label": "The Halani Gates · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "The Halani Gates · Reached the area"
+  },
+  {
+    "id": "act2:G2_3:main:0",
+    "label": "The Halani Gates · Asala'ya 3 kapı boyunca eşlik et",
+    "en": "The Halani Gates · Escort Asala through 3 gates",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_3:main:1",
+    "label": "The Halani Gates · Jamanra ile savaş → Merdivenlerden çık — Skill Gem (7)",
+    "en": "The Halani Gates · Fight Jamanra → Take Stairs — Skill Gem (7)",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_3:main:2",
+    "label": "The Halani Gates · The Ardura Caravan'a dön → Zarka ve Asala ile konuş",
+    "en": "The Halani Gates · Return to The Ardura Caravan → Speak to Zarka and Asala",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_5_1:visited",
+    "label": "Mastodon Badlands · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "Mastodon Badlands · Reached the area"
+  },
+  {
+    "id": "act2:G2_5_1:side:0",
+    "label": "Mastodon Badlands · Kenarlarda Effigy'yi ara — Support Gem (2)",
+    "en": "Mastodon Badlands · Search edges for Effigy — Support Gem (2)",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_5_1:main:1",
+    "label": "Mastodon Badlands · The Bone Pits'e git",
+    "en": "Mastodon Badlands · Go to The Bone Pits",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_5_2:visited",
+    "label": "The Bone Pits · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "The Bone Pits · Reached the area"
+  },
+  {
+    "id": "act2:G2_5_2:main:0",
+    "label": "The Bone Pits · Iktab ve Ekbab'ı öldür — Support Gem (2)",
+    "en": "The Bone Pits · Kill Iktab & Ekbab — Support Gem (2)",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_5_2:main:1",
+    "label": "The Bone Pits · The Ardura Caravan'a dön → Zarka ile konuş",
+    "en": "The Bone Pits · Return to The Ardura Caravan → Speak to Zarka",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_4_1:visited",
+    "label": "Keth · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "Keth · Reached the area"
+  },
+  {
+    "id": "act2:G2_4_1:side:0",
+    "label": "Keth · Kabala'yı öldür — 2 pasif puan",
+    "en": "Keth · Kill Kabala — 2 Passives",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_4_1:side:1",
+    "label": "Keth · Abandoned Prayer'ı ara — Magic Amulet",
+    "en": "Keth · Search for Abandoned Prayer — Magic Amulet",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_4_1:main:2",
+    "label": "Keth · The Lost City'ye git",
+    "en": "Keth · Go to The Lost City",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_4_2:visited",
+    "label": "The Lost City · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "The Lost City · Reached the area"
+  },
+  {
+    "id": "act2:G2_4_2:note:0",
+    "label": "The Lost City · Kabala Clan Relic Buried Shrines'da da düşer",
+    "en": "The Lost City · Kabala Clan Relic also drops in Buried Shrines",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_4_2:side:0",
+    "label": "The Lost City · Golden Tomb'u ara — Spirit Gem (6)",
+    "en": "The Lost City · Search for Golden Tomb — Spirit Gem (6)",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_4_2:main:1",
+    "label": "The Lost City · Buried Shrines'a git",
+    "en": "The Lost City · Go to Buried Shrines",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_4_3:visited",
+    "label": "Buried Shrines · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "Buried Shrines · Reached the area"
+  },
+  {
+    "id": "act2:G2_4_3:note:0",
+    "label": "Buried Shrines · Fire Resistance yüzüğünü seç (Azarian ateş hasarı vurur)",
+    "en": "Buried Shrines · Pick Fire Resistance Ring (Azarian deals Fire Damage)",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_4_3:side:0",
+    "label": "Buried Shrines · Elemental Shrine'ı ara — Resistance Ring",
+    "en": "Buried Shrines · Search for Elemental Shrine — Resistance Ring",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_4_3:main:1",
+    "label": "Buried Shrines · Azarian'ı öldür → Water Goddess ile konuş — Support Gem (2)",
+    "en": "Buried Shrines · Kill Azarian → Speak to Water Goddess — Support Gem (2)",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_4_3:main:2",
+    "label": "Buried Shrines · The Ardura Caravan'a dön → Zarka ile konuş",
+    "en": "Buried Shrines · Return to The Ardura Caravan → Speak to Zarka",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_6:visited",
+    "label": "Valley of the Titans · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "Valley of the Titans · Reached the area"
+  },
+  {
+    "id": "act2:G2_6:side:0",
+    "label": "Valley of the Titans · Relic Altar'ı bul (Kabala/Sun Clan Relic gerekir) — +1 Charm Slot",
+    "en": "Valley of the Titans · Find Relic Altar (Kabala/Sun Clan Relics Required) — +1 Charm Slot",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_6:main:1",
+    "label": "Valley of the Titans · 3 Ancient Seal'ı etkinleştir",
+    "en": "Valley of the Titans · Activate 3 Ancient Seals",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_6:main:2",
+    "label": "Valley of the Titans · The Titan Grotto'ya git",
+    "en": "Valley of the Titans · Go to The Titan Grotto",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_7:visited",
+    "label": "The Titan Grotto · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "The Titan Grotto · Reached the area"
+  },
+  {
+    "id": "act2:G2_7:side:0",
+    "label": "The Titan Grotto · Titan's Sword'u ara — Lesser Rune",
+    "en": "The Titan Grotto · Search for Titan's Sword — Lesser Rune",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_7:main:1",
+    "label": "The Titan Grotto · Zalmarath'ı öldür → Flame Ruby'yi al — Support Gem (2)",
+    "en": "The Titan Grotto · Kill Zalmarath → Pick Flame Ruby — Support Gem (2)",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_7:main:2",
+    "label": "The Titan Grotto · The Ardura Caravan'a dön → Zarka ile konuş",
+    "en": "The Titan Grotto · Return to The Ardura Caravan → Speak to Zarka",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_8:visited",
+    "label": "Deshar · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "Deshar · Reached the area"
+  },
+  {
+    "id": "act2:G2_8:side:0",
+    "label": "Deshar · Unremembered Skeleton'ı ara — Artificer's Orb",
+    "en": "Deshar · Search for Unremembered Skeleton — Artificer's Orb",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_8:side:1",
+    "label": "Deshar · Fallen Dekhara'yı bul — 2 pasif puan",
+    "en": "Deshar · Find Fallen Dekhara — 2 Passives",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_8:main:2",
+    "label": "Deshar · Path of Mourning'e git",
+    "en": "Deshar · Go to Path of Mourning",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_9_1:visited",
+    "label": "Path of Mourning · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "Path of Mourning · Reached the area"
+  },
+  {
+    "id": "act2:G2_9_1:side:0",
+    "label": "Path of Mourning · Hushed Urn'ü ara — Support Gem (2)",
+    "en": "Path of Mourning · Search for Hushed Urn — Support Gem (2)",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_9_1:main:1",
+    "label": "Path of Mourning · The Spires of Deshar'a git",
+    "en": "Path of Mourning · Go to The Spires of Deshar",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_9_2:visited",
+    "label": "The Spires of Deshar · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "The Spires of Deshar · Reached the area"
+  },
+  {
+    "id": "act2:G2_9_2:side:0",
+    "label": "The Spires of Deshar · Sisters of Garukhan'ı bul — +10% Lightning Resistance",
+    "en": "The Spires of Deshar · Find Sisters of Garukhan — +10% Lightning Resistance",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_9_2:main:1",
+    "label": "The Spires of Deshar · Tor Gul'ü öldür",
+    "en": "The Spires of Deshar · Kill Tor Gul",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_9_2:main:2",
+    "label": "The Spires of Deshar · The Ardura Caravan'a dön → Asala ile konuş",
+    "en": "The Spires of Deshar · Return to The Ardura Caravan → Speak to Asala",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_11:visited",
+    "label": "The Dreadnought's Wake · Bölgeye ulaştım",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_11:area",
+    "label": "The Dreadnought's Wake · Bu bölgeyi tamamla.",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_11:note:0",
+    "label": "The Dreadnought's Wake · Bölgenin çıkışı kasabaya açılır (The Ardura Caravan).",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_12:visited",
+    "label": "The Dreadnought · Bölgeye ulaştım",
+    "act": "act2",
+    "en": "The Dreadnought · Reached the area"
+  },
+  {
+    "id": "act2:G2_12:note:0",
+    "label": "The Dreadnought · XP/ekipman kasmak için iyi bölge",
+    "en": "The Dreadnought · Good area to farm xp/gear",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_12:main:0",
+    "label": "The Dreadnought · Jamanra'yı öldür",
+    "en": "The Dreadnought · Kill Jamanra",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_12:main:1",
+    "label": "The Dreadnought · The Ardura Caravan'a dön → Hooded One ile konuş",
+    "en": "The Dreadnought · Return to The Ardura Caravan → Speak to Hooded One",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_13:visited",
+    "label": "Trial of the Sekhemas · Bölgeye ulaştım",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_13:area",
+    "label": "Trial of the Sekhemas · Djinn Barya ile ilk Ascendancy denemeni tamamla.",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_13:note:0",
+    "label": "Trial of the Sekhemas · Ascendancy denemesi (Ascent to Power): ilk Ascendancy puanları için Trial of the Sekhemas.",
+    "act": "act2"
+  },
+  {
+    "id": "act2:G2_13:note:1",
+    "label": "Trial of the Sekhemas · Bölgenin çıkışı kasabaya açılır (The Ardura Caravan).",
+    "act": "act2"
+  },
+  {
+    "id": "act2:ExpeditionSubArea_Kalguur_Act2:visited",
+    "label": "Skull of the Titan · Bölgeye ulaştım",
+    "act": "act2"
+  },
+  {
+    "id": "act2:ExpeditionSubArea_Kalguur_Act2:area",
+    "label": "Skull of the Titan · Bu bölgeyi tamamla.",
+    "act": "act2"
+  },
+  {
+    "id": "act2:ExpeditionSubArea_Kalguur_Act2:note:0",
+    "label": "Skull of the Titan · İsteğe bağlı Expedition bölgesi.",
+    "act": "act2"
+  },
+  {
+    "id": "act2:ExpeditionSubArea_Kalguur_Act2:note:1",
+    "label": "Skull of the Titan · Bölgenin çıkışı kasabaya açılır (The Ardura Caravan).",
+    "act": "act2"
+  },
+  {
+    "id": "act2:Abyss_Intro:visited",
+    "label": "Lightless Passage · Bölgeye ulaştım",
+    "act": "act2"
+  },
+  {
+    "id": "act2:Abyss_Intro:area",
+    "label": "Lightless Passage · Bu bölgeyi tamamla.",
+    "act": "act2"
+  },
+  {
+    "id": "act2:Abyss_Intro:note:0",
+    "label": "Lightless Passage · İsteğe bağlı Abyss bölgesi; The Well of Souls'a açılır.",
+    "act": "act2"
+  },
+  {
+    "id": "act2:Abyss_Intro:note:1",
+    "label": "Lightless Passage · Çıkmaz bölge; işin bitince kasabaya dön (The Ardura Caravan).",
+    "act": "act2"
+  },
+  {
+    "id": "act2:Abyss_Hub:visited",
+    "label": "The Well of Souls · Bölgeye ulaştım",
+    "act": "act2"
+  },
+  {
+    "id": "act2:Abyss_Hub:area",
+    "label": "The Well of Souls · Bu bölgeyi tamamla.",
+    "act": "act2"
+  },
+  {
+    "id": "act2:Abyss_Hub:note:0",
+    "label": "The Well of Souls · Yan görev The Well of Souls (Abyss).",
+    "act": "act2"
+  },
+  {
+    "id": "act2:Abyss_Hub:note:1",
+    "label": "The Well of Souls · Çıkmaz bölge; işin bitince kasabaya dön (The Ardura Caravan).",
+    "act": "act2"
+  },
+  {
+    "id": "act3:G3_1:visited",
+    "label": "Sandswept Marsh · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "Sandswept Marsh · Reached the area"
+  },
+  {
+    "id": "act3:G3_1:side:0",
+    "label": "Sandswept Marsh · Rootdredge'i öldür — Skill Gem (9)",
+    "en": "Sandswept Marsh · Kill Rootdredge — Skill Gem (9)",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_1:side:1",
+    "label": "Sandswept Marsh · Orok Campfire'ı ara — Lesser Jeweller's Orb",
+    "en": "Sandswept Marsh · Search for Orok Campfire — Lesser Jeweller's Orb",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_1:side:2",
+    "label": "Sandswept Marsh · Hanging Tree'deki cesedi bul — Magic Ring",
+    "en": "Sandswept Marsh · Find Corpse at Hanging Tree — Magic Ring",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_1:main:3",
+    "label": "Sandswept Marsh · Ziggurat Encampment'a gir",
+    "en": "Sandswept Marsh · Enter Ziggurat Encampment",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_town:visited",
+    "label": "Ziggurat Encampment · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "Ziggurat Encampment · Reached the area"
+  },
+  {
+    "id": "act3:G3_town:main:0",
+    "label": "Ziggurat Encampment · NPC'lerle konuş → Jungle Ruins'e git",
+    "en": "Ziggurat Encampment · Speak to NPCs → Go to Jungle Ruins",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_town:main:1",
+    "label": "Ziggurat Encampment · The Matlan Waterways sonrası: Alva ile konuş → The Drowned City'ye git",
+    "en": "Ziggurat Encampment · After The Matlan Waterways: Speak to Alva → Go to The Drowned City",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_town:main:2",
+    "label": "Ziggurat Encampment · Apex of Filth sonrası: Alva ile konuş → Temple of Kopec'e git",
+    "en": "Ziggurat Encampment · After Apex of Filth: Speak to Alva → Go to Temple of Kopec",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_town:main:3",
+    "label": "Ziggurat Encampment · Temple of Kopec sonrası: Geçmişte Alva'yı takip et → Utzaal'a git",
+    "en": "Ziggurat Encampment · After Temple of Kopec: Follow Alva in the past → Go to Utzaal",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_3:visited",
+    "label": "Jungle Ruins · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "Jungle Ruins · Reached the area"
+  },
+  {
+    "id": "act3:G3_3:note:0",
+    "label": "Jungle Ruins · Waypoint'i almayı unutma",
+    "en": "Jungle Ruins · Make sure to get waypoint",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_3:side:0",
+    "label": "Jungle Ruins · Troubled Camp'ı bul — Satıcı, Rare eşyalar",
+    "en": "Jungle Ruins · Find Troubled Camp — Vendor, Rare Items",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_3:side:1",
+    "label": "Jungle Ruins · Mighty Silverfist'i öldür — 2 pasif puan",
+    "en": "Jungle Ruins · Kill Mighty Silverfist — 2 Passives",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_3:main:2",
+    "label": "Jungle Ruins · Infested Barrens'a git",
+    "en": "Jungle Ruins · Go to Infested Barrens",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_3:main:3",
+    "label": "Jungle Ruins · Jiquani's Sanctum sonrası: Stone Altar'ı etkinleştir → The Matlan Waterways'e git",
+    "en": "Jungle Ruins · After Jiquani's Sanctum: Activate Stone Altar → Go to The Matlan Waterways",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_4:visited",
+    "label": "The Venom Crypts · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "The Venom Crypts · Reached the area"
+  },
+  {
+    "id": "act3:G3_4:side:0",
+    "label": "The Venom Crypts · Corpse-snake Venom'u ara — Artificer's Orb, Birini seç:, 25% Stun Threshold, 30% Mana Regeneration Rate, 25% Elemental Ailment Threshold",
+    "en": "The Venom Crypts · Search for Corpse-snake Venom — Artificer's Orb, Choose one:, 25% Stun Threshold, 30% Mana Regeneration Rate, 25% Elemental Ailment Threshold",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_4:main:1",
+    "label": "The Venom Crypts · Jungle Ruins'e dön",
+    "en": "The Venom Crypts · Return to Jungle Ruins",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_2_1:visited",
+    "label": "Infested Barrens · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "Infested Barrens · Reached the area"
+  },
+  {
+    "id": "act3:G3_2_1:side:0",
+    "label": "Infested Barrens · Troubled Camp'ı bul — Satıcı, Rare eşyalar",
+    "en": "Infested Barrens · Find Troubled Camp — Vendor, Rare Items",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_2_1:main:1",
+    "label": "Infested Barrens · Chimeral Wetlands'e git",
+    "en": "Infested Barrens · Go to Chimeral Wetlands",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_5:visited",
+    "label": "Chimeral Wetlands · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "Chimeral Wetlands · Reached the area"
+  },
+  {
+    "id": "act3:G3_5:main:0",
+    "label": "Chimeral Wetlands · Xyclucian'ı öldür",
+    "en": "Chimeral Wetlands · Kill Xyclucian",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_5:main:1",
+    "label": "Chimeral Wetlands · Ultimatum görev eşyasını al",
+    "en": "Chimeral Wetlands · Loot Ultimatum Quest Item",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_5:main:2",
+    "label": "Chimeral Wetlands · Jiquani's Machinarium'a git",
+    "en": "Chimeral Wetlands · Go to Jiquani's Machinarium",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_6_1:visited",
+    "label": "Jiquani's Machinarium · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "Jiquani's Machinarium · Reached the area"
+  },
+  {
+    "id": "act3:G3_6_1:note:0",
+    "label": "Jiquani's Machinarium · 2 Small Soul Core gerekir",
+    "en": "Jiquani's Machinarium · Need 2 Small Soul Core",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_6_1:side:0",
+    "label": "Jiquani's Machinarium · Blackjaw'ı öldür (1 ekstra Small Soul Core) — +10% Fire Resistance",
+    "en": "Jiquani's Machinarium · Kill Blackjaw (1 Extra Small Soul Core) — +10% Fire Resistance",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_6_1:main:1",
+    "label": "Jiquani's Machinarium · Soul Core'larla alanları aç",
+    "en": "Jiquani's Machinarium · Unlock areas using Soul Cores",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_6_1:main:2",
+    "label": "Jiquani's Machinarium · Jiquani's Sanctum'a git",
+    "en": "Jiquani's Machinarium · Go to Jiquani's Sanctum",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_6_2:visited",
+    "label": "Jiquani's Sanctum · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "Jiquani's Sanctum · Reached the area"
+  },
+  {
+    "id": "act3:G3_6_2:main:0",
+    "label": "Jiquani's Sanctum · Medium Soul Core'larla 2 Generator'ı etkinleştir",
+    "en": "Jiquani's Sanctum · Activate 2 Generators using Medium Soul Cores",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_6_2:main:1",
+    "label": "Jiquani's Sanctum · Zicoatl'ı öldür",
+    "en": "Jiquani's Sanctum · Kill Zicoatl",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_6_2:main:2",
+    "label": "Jiquani's Sanctum · Large Soul Core'u al",
+    "en": "Jiquani's Sanctum · Loot Large Soul Core",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_6_2:main:3",
+    "label": "Jiquani's Sanctum · Jungle Ruins'e dön",
+    "en": "Jiquani's Sanctum · Return to Jungle Ruins",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_2_2:visited",
+    "label": "The Matlan Waterways · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "The Matlan Waterways · Reached the area"
+  },
+  {
+    "id": "act3:G3_2_2:side:0",
+    "label": "The Matlan Waterways · Narag's Hut'ı bul — Rare silah",
+    "en": "The Matlan Waterways · Find Narag's Hut — Rare Weapon",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_2_2:main:1",
+    "label": "The Matlan Waterways · Su dolu bölümleri boşalt",
+    "en": "The Matlan Waterways · Drain water-filled sections",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_2_2:side:2",
+    "label": "The Matlan Waterways · The Azak Bog'u temizle (XP / ekipman) — +30 Spirit, Spirit Gem (10)",
+    "en": "The Matlan Waterways · Clear The Azak Bog (XP / Gear) — +30 Spirit, Spirit Gem (10)",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_2_2:main:3",
+    "label": "The Matlan Waterways · Ziggurat Encampment'a dön",
+    "en": "The Matlan Waterways · Return to Ziggurat Encampment",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_7:visited",
+    "label": "The Azak Bog · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "The Azak Bog · Reached the area"
+  },
+  {
+    "id": "act3:G3_7:note:0",
+    "label": "The Azak Bog · XP/ekipman kasmak için iyi bölge",
+    "en": "The Azak Bog · Good area to farm XP / Gear",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_7:side:0",
+    "label": "The Azak Bog · Ignagduk'u öldür — +30 Spirit, Spirit Gem (10)",
+    "en": "The Azak Bog · Kill Ignagduk — +30 Spirit, Spirit Gem (10)",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_8:visited",
+    "label": "The Drowned City · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "The Drowned City · Reached the area"
+  },
+  {
+    "id": "act3:G3_8:side:0",
+    "label": "The Drowned City · The Molten Vault'u temizle — Skill Gem (10), Reforging Bench açılır",
+    "en": "The Drowned City · Clear The Molten Vault — Skill Gem (10), Unlocks Reforging Bench",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_8:main:1",
+    "label": "The Drowned City · Apex of Filth'e git",
+    "en": "The Drowned City · Go to Apex of Filth",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_9:visited",
+    "label": "The Molten Vault · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "The Molten Vault · Reached the area"
+  },
+  {
+    "id": "act3:G3_9:note:0",
+    "label": "The Molten Vault · Mektul'un 4 dakikalık süresi var",
+    "en": "The Molten Vault · Mektul has a 4 min timer",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_9:side:0",
+    "label": "The Molten Vault · Mektul'u öldür — Skill Gem (10), Reforging Bench açılır",
+    "en": "The Molten Vault · Kill Mektul — Skill Gem (10), Unlocks Reforging Bench",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_9:main:1",
+    "label": "The Molten Vault · The Drowned City'ye dön",
+    "en": "The Molten Vault · Return to The Drowned City",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_11:visited",
+    "label": "Apex of Filth · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "Apex of Filth · Reached the area"
+  },
+  {
+    "id": "act3:G3_11:side:0",
+    "label": "Apex of Filth · Kırmızı, yeşil ve mavi mantar düşene kadar temizle → Kazana koy — Life Flask, Mana Flask",
+    "en": "Apex of Filth · Clear until Red, Green & Blue Mushrooms drop → Place in Cauldron — Life Flask, Mana Flask",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_11:main:1",
+    "label": "Apex of Filth · Queen of Filth'i öldür",
+    "en": "Apex of Filth · Kill Queen of Filth",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_11:main:2",
+    "label": "Apex of Filth · Temple Door Idol'ü al → Ziggurat Encampment'a dön",
+    "en": "Apex of Filth · Loot Temple Door Idol → Return to Ziggurat Encampment",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_12:visited",
+    "label": "Temple of Kopec · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "Temple of Kopec · Reached the area"
+  },
+  {
+    "id": "act3:G3_12:main:0",
+    "label": "Temple of Kopec · Köşelerde merdiven ara → En üst kata çık",
+    "en": "Temple of Kopec · Search corners for stairs → Ascend to top floor",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_12:main:1",
+    "label": "Temple of Kopec · Ketzuli'yi öldür",
+    "en": "Temple of Kopec · Kill Ketzuli",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_12:main:2",
+    "label": "Temple of Kopec · Alva ile konuş → Ziggurat Encampment'a dön",
+    "en": "Temple of Kopec · Speak to Alva → Return to Ziggurat Encampment",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_14:visited",
+    "label": "Utzaal · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "Utzaal · Reached the area"
+  },
+  {
+    "id": "act3:G3_14:side:0",
+    "label": "Utzaal · Peculiar Fortunes'ı ara — Gold",
+    "en": "Utzaal · Search for Peculiar Fortunes — Gold",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_14:side:1",
+    "label": "Utzaal · Chaos Statue'yu bul — Inscribed Ultimatum",
+    "en": "Utzaal · Find the Chaos Statue — Inscribed Ultimatum",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_14:side:2",
+    "label": "Utzaal · Sacrificial Heart'ı bul — 2 pasif puan",
+    "en": "Utzaal · Find Sacrificial Heart — 2 Passives",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_14:main:3",
+    "label": "Utzaal · Viper Napuatzi'yi öldür",
+    "en": "Utzaal · Kill Viper Napuatzi",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_14:main:4",
+    "label": "Utzaal · Aggorat'a git",
+    "en": "Utzaal · Go to Aggorat",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_16:visited",
+    "label": "Aggorat · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "Aggorat · Reached the area"
+  },
+  {
+    "id": "act3:G3_16:side:0",
+    "label": "Aggorat · Peculiar Fortunes'ı ara — Gold",
+    "en": "Aggorat · Search for Peculiar Fortunes — Gold",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_16:side:1",
+    "label": "Aggorat · Sunağı bul → Sacrificial Heart'ı yerleştir (Utzaal gerekir) — 2 pasif puan",
+    "en": "Aggorat · Find altar → Place Sacrificial Heart (Utzaal Required) — 2 Passives",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_16:main:2",
+    "label": "Aggorat · The Black Chambers'a git",
+    "en": "Aggorat · Go to The Black Chambers",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_17:visited",
+    "label": "The Black Chambers · Bölgeye ulaştım",
+    "act": "act3",
+    "en": "The Black Chambers · Reached the area"
+  },
+  {
+    "id": "act3:G3_17:main:0",
+    "label": "The Black Chambers · Doryani ile savaş",
+    "en": "The Black Chambers · Fight Doryani",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_17:main:1",
+    "label": "The Black Chambers · Ziggurat Encampment'a dön → Doryani ile konuş",
+    "en": "The Black Chambers · Return to Ziggurat Encampment → Speak to Doryani",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_10_Airlock:visited",
+    "label": "The Temple of Chaos · Bölgeye ulaştım",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_10_Airlock:area",
+    "label": "The Temple of Chaos · Bu bölgeyi tamamla.",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_10_Airlock:note:0",
+    "label": "The Temple of Chaos · Trial of Chaos (Ascendancy denemesi) buradan açılır.",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_10_Airlock:note:1",
+    "label": "The Temple of Chaos · Sonraki bölge: The Trial of Chaos.",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_10:visited",
+    "label": "The Trial of Chaos · Bölgeye ulaştım",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_10:area",
+    "label": "The Trial of Chaos · Bu bölgeyi tamamla.",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_10:note:0",
+    "label": "The Trial of Chaos · Ascendancy denemesi (The Trials of Chaos): Ascendancy puanları için Trial of Chaos.",
+    "act": "act3"
+  },
+  {
+    "id": "act3:G3_10:note:1",
+    "label": "The Trial of Chaos · Çıkmaz bölge; işin bitince kasabaya dön (Ziggurat Encampment).",
+    "act": "act3"
+  },
+  {
+    "id": "act3:ExpeditionSubArea_Kalguur_Act3:visited",
+    "label": "Mystic Refuge · Bölgeye ulaştım",
+    "act": "act3"
+  },
+  {
+    "id": "act3:ExpeditionSubArea_Kalguur_Act3:area",
+    "label": "Mystic Refuge · Bu bölgeyi tamamla.",
+    "act": "act3"
+  },
+  {
+    "id": "act3:ExpeditionSubArea_Kalguur_Act3:note:0",
+    "label": "Mystic Refuge · İsteğe bağlı Expedition bölgesi.",
+    "act": "act3"
+  },
+  {
+    "id": "act3:ExpeditionSubArea_Kalguur_Act3:note:1",
+    "label": "Mystic Refuge · Çıkmaz bölge; işin bitince kasabaya dön (Ziggurat Encampment).",
+    "act": "act3"
+  },
+  {
+    "id": "act4:G4_town:visited",
+    "label": "Kingsmarch · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Kingsmarch · Reached the area"
+  },
+  {
+    "id": "act4:G4_town:note:0",
+    "label": "Kingsmarch · Rota 1: Isle of Kin → Volcanic Warrens",
+    "en": "Kingsmarch · Route 1: Isle of Kin → Volcanic Warrens",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_town:note:1",
+    "label": "Kingsmarch · Rota 2: Kedge Bay → Journey's End",
+    "en": "Kingsmarch · Route 2: Kedge Bay → Journey's End",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_town:note:2",
+    "label": "Kingsmarch · Rota 3: Abandoned Prison → Solitary Confinement",
+    "en": "Kingsmarch · Route 3: Abandoned Prison → Solitary Confinement",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_town:note:3",
+    "label": "Kingsmarch · Rota 4: Whakapanu Island → Singing Caverns",
+    "en": "Kingsmarch · Route 4: Whakapanu Island → Singing Caverns",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_town:note:4",
+    "label": "Kingsmarch · Rota 5: Shrike Island → Eye of Hinekora → Trial of the Ancestors",
+    "en": "Kingsmarch · Route 5: Shrike Island → Eye of Hinekora → Trial of the Ancestors",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_town:note:5",
+    "label": "Kingsmarch · Rota 6: Arastas → The Excavation → Ngakanu → The Refuge",
+    "en": "Kingsmarch · Route 6: Arastas → The Excavation → Ngakanu → The Refuge",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_3_1:visited",
+    "label": "Whakapanu Island · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Whakapanu Island · Reached the area"
+  },
+  {
+    "id": "act4:G4_3_1:side:0",
+    "label": "Whakapanu Island · Crabshell Cavern'ı ara → Rare yengeci öldür — Support Gem (4)",
+    "en": "Whakapanu Island · Search for Crabshell Cavern → Kill Rare Crab — Support Gem (4)",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_3_1:side:1",
+    "label": "Whakapanu Island · Petrified Pirate'ı ara — Torn Map Piece (3/4)",
+    "en": "Whakapanu Island · Search for Petrified Pirate — Torn Map Piece (3/4)",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_3_1:side:2",
+    "label": "Whakapanu Island · Great White One'ı öldür — Birini seç:, 30% Armour, Evasion and ES, 15% Armour vs Ele., Deflec., Faster ES",
+    "en": "Whakapanu Island · Kill Great White One — Choose one:, 30% Armour, Evasion and ES, 15% Armour vs Ele., Deflec., Faster ES",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_3_1:main:3",
+    "label": "Whakapanu Island · Singing Caverns'a git",
+    "en": "Whakapanu Island · Go to Singing Caverns",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_3_2:visited",
+    "label": "Singing Caverns · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Singing Caverns · Reached the area"
+  },
+  {
+    "id": "act4:G4_3_2:side:0",
+    "label": "Singing Caverns · Beckoning Clam'i ara — Rare Pearlescent Amulet",
+    "en": "Singing Caverns · Search for Beckoning Clam — Rare Pearlescent Amulet",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_3_2:main:1",
+    "label": "Singing Caverns · Diamora'yı öldür",
+    "en": "Singing Caverns · Kill Diamora",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_3_2:main:2",
+    "label": "Singing Caverns · Hooded One ile konuş",
+    "en": "Singing Caverns · Speak to Hooded One",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_3_2:main:3",
+    "label": "Singing Caverns · Gemiye dön → Shrike Island'a yelken aç",
+    "en": "Singing Caverns · Return to ship → Sail to Shrike Island",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_7:visited",
+    "label": "Shrike Island · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Shrike Island · Reached the area"
+  },
+  {
+    "id": "act4:G4_7:side:0",
+    "label": "Shrike Island · Corpse Nest'i ara — Torn Map Piece (4/4)",
+    "en": "Shrike Island · Search for Corpse Nest — Torn Map Piece (4/4)",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_7:main:1",
+    "label": "Shrike Island · Scourge'u öldür",
+    "en": "Shrike Island · Kill Scourge",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_7:main:2",
+    "label": "Shrike Island · Matiki'yi kurtar → Gemiye dön",
+    "en": "Shrike Island · Free Matiki → Return to Ship",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_7:main:3",
+    "label": "Shrike Island · Matiki ile konuş → Eye of Hinekora'ya yelken aç",
+    "en": "Shrike Island · Speak to Matiki → Sail to Eye of Hinekora",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_5_1:visited",
+    "label": "Abandoned Prison · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Abandoned Prison · Reached the area"
+  },
+  {
+    "id": "act4:G4_5_1:side:0",
+    "label": "Abandoned Prison · Chapel Key düşene kadar temizle → Chapel'a gir — 30% Life Recovery Flasks, 30% Mana Recovery from Flasks",
+    "en": "Abandoned Prison · Clear until Chapel Key drops → Enter Chapel — 30% Life Recovery Flasks, 30% Mana Recovery from Flasks",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_5_1:side:1",
+    "label": "Abandoned Prison · Armoury'yi ara (kol) — Rare eşyalar",
+    "en": "Abandoned Prison · Search for Armoury (Lever) — Rare Items",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_5_1:main:2",
+    "label": "Abandoned Prison · Solitary Confinement'a git",
+    "en": "Abandoned Prison · Go to Solitary Confinement",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_5_2:visited",
+    "label": "Solitary Confinement · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Solitary Confinement · Reached the area"
+  },
+  {
+    "id": "act4:G4_5_2:main:0",
+    "label": "Solitary Confinement · Prisoner'ı öldür",
+    "en": "Solitary Confinement · Kill Prisoner",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_5_2:main:1",
+    "label": "Solitary Confinement · Hooded One ile konuş",
+    "en": "Solitary Confinement · Speak to Hooded One",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_5_2:main:2",
+    "label": "Solitary Confinement · Gemiye dön → Whakapanu Island'a yelken aç",
+    "en": "Solitary Confinement · Return to ship → Sail to Whakapanu Island",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_1_1:visited",
+    "label": "Isle of Kin · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Isle of Kin · Reached the area"
+  },
+  {
+    "id": "act4:G4_1_1:side:0",
+    "label": "Isle of Kin · Blind Beast'i öldür — Greater Rune",
+    "en": "Isle of Kin · Kill Blind Beast — Greater Rune",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_1_1:side:1",
+    "label": "Isle of Kin · Beast Pen'i bul → Rare canavarı öldür — Support Gem (4)",
+    "en": "Isle of Kin · Find Beast Pen → Kill Rare Beast — Support Gem (4)",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_1_1:side:2",
+    "label": "Isle of Kin · Fossilized Formation'ı ara — Lesser Jeweller's Orb",
+    "en": "Isle of Kin · Search for Fossilized Formation — Lesser Jeweller's Orb",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_1_1:side:3",
+    "label": "Isle of Kin · Kıyıda Sailor's Body'yi ara — Torn Map Piece (1/4)",
+    "en": "Isle of Kin · Search shore for Sailor's Body — Torn Map Piece (1/4)",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_1_1:main:4",
+    "label": "Isle of Kin · Volcanic Warrens'a git",
+    "en": "Isle of Kin · Go to Volcanic Warrens",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_1_2:visited",
+    "label": "Volcanic Warrens · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Volcanic Warrens · Reached the area"
+  },
+  {
+    "id": "act4:G4_1_2:side:0",
+    "label": "Volcanic Warrens · Volcanic Nest'i bul → 2 Golem'i öldür — Magic Ring, Rare Ring",
+    "en": "Volcanic Warrens · Find Volcanic Nest → Kill 2 Golems — Magic Ring, Rare Ring",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_1_2:main:1",
+    "label": "Volcanic Warrens · Krutog'u öldür",
+    "en": "Volcanic Warrens · Kill Krutog",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_1_2:main:2",
+    "label": "Volcanic Warrens · Gemiye dön → Kedge Bay'e yelken aç",
+    "en": "Volcanic Warrens · Return to ship → Sail to Kedge Bay",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_4_1:visited",
+    "label": "Eye of Hinekora · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Eye of Hinekora · Reached the area"
+  },
+  {
+    "id": "act4:G4_4_1:main:0",
+    "label": "Eye of Hinekora · Matiki ve Navali ile konuş",
+    "en": "Eye of Hinekora · Speak to Matiki and Navali",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_4_1:main:1",
+    "label": "Eye of Hinekora · Kaom, Maata ve Rakiata'nın sınavlarını geç",
+    "en": "Eye of Hinekora · Pass Kaom's, Maata's and Rakiata's Test",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_4_1:side:2",
+    "label": "Eye of Hinekora · Silent Halls'u ara → Saygını göster — +5% to Maximum Mana",
+    "en": "Eye of Hinekora · Search for Silent Halls → Pay your respects — +5% to Maximum Mana",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_4_1:main:3",
+    "label": "Eye of Hinekora · Halls of the Dead'e git",
+    "en": "Eye of Hinekora · Go to Halls of the Dead",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_4_2:visited",
+    "label": "Halls of the Dead · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Halls of the Dead · Reached the area"
+  },
+  {
+    "id": "act4:G4_4_2:side:0",
+    "label": "Halls of the Dead · Tawhoa, Tasalio ve Ngamahu'nun sınavlarını geç — Blank Tattoo (×3)",
+    "en": "Halls of the Dead · Pass Tawhoa's, Tasalio's and Ngamahu's Test — Blank Tattoo (×3)",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_4_2:main:1",
+    "label": "Halls of the Dead · Yama'yı öldür — 2 pasif puan",
+    "en": "Halls of the Dead · Kill Yama — 2 Passives",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_4_2:main:2",
+    "label": "Halls of the Dead · Silver Coin'i al",
+    "en": "Halls of the Dead · Loot Silver Coin",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_4_2:main:3",
+    "label": "Halls of the Dead · Trial of the Ancestors'a git",
+    "en": "Halls of the Dead · Go to Trial of the Ancestors",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_4_3:visited",
+    "label": "Trial of the Ancestors · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Trial of the Ancestors · Reached the area"
+  },
+  {
+    "id": "act4:G4_4_3:main:0",
+    "label": "Trial of the Ancestors · Navali ile konuş — 2 pasif puan",
+    "en": "Trial of the Ancestors · Speak to Navali — 2 Passives",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_4_3:main:1",
+    "label": "Trial of the Ancestors · Gemiye dön → Arastas'a yelken aç",
+    "en": "Trial of the Ancestors · Return to ship → Sail to Arastas",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_2_1:visited",
+    "label": "Kedge Bay · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Kedge Bay · Reached the area"
+  },
+  {
+    "id": "act4:G4_2_1:side:0",
+    "label": "Kedge Bay · Abandoned Ship'i ara — Lesser Jeweller's Orb",
+    "en": "Kedge Bay · Search for Abandoned Ship — Lesser Jeweller's Orb",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_2_1:side:1",
+    "label": "Kedge Bay · Dead Man's Chest'i ara — Torn Map Piece (2/4)",
+    "en": "Kedge Bay · Search for Dead Man's Chest — Torn Map Piece (2/4)",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_2_1:main:2",
+    "label": "Kedge Bay · Journey's End'e git",
+    "en": "Kedge Bay · Go to Journey's End",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_2_2:visited",
+    "label": "Journey's End · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Journey's End · Reached the area"
+  },
+  {
+    "id": "act4:G4_2_2:main:0",
+    "label": "Journey's End · Captain Hartlin'i öldür",
+    "en": "Journey's End · Kill Captain Hartlin",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_2_2:main:1",
+    "label": "Journey's End · Versium'u al → Kingsmarch'ta Dannig ile konuş",
+    "en": "Journey's End · Loot Versium → Speak to Dannig in Kingsmarch",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_2_2:main:2",
+    "label": "Journey's End · Freya'yı kurtar",
+    "en": "Journey's End · Free Freya",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_2_2:main:3",
+    "label": "Journey's End · Omniphobia'yı öldür — Skill Gem (13), 2 pasif puan",
+    "en": "Journey's End · Kill Omniphobia — Skill Gem (13), 2 Passives",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_2_2:main:4",
+    "label": "Journey's End · Gemiye dön → Abandoned Prison'a yelken aç",
+    "en": "Journey's End · Return to ship → Sail to Abandoned Prison",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_8b:visited",
+    "label": "Arastas · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Arastas · Reached the area"
+  },
+  {
+    "id": "act4:G4_8b:main:0",
+    "label": "Arastas · Missionary Lorandis ile konuş",
+    "en": "Arastas · Speak to Missionary Lorandis",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_8b:side:1",
+    "label": "Arastas · Town Square'de Morning Bell'i ara — Regal Orb (×3)",
+    "en": "Arastas · Search Town Square for Morning Bell — Regal Orb (×3)",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_8b:side:2",
+    "label": "Arastas · Cliffside'da Evening Bell'i ara — Exalted Orb (×3)",
+    "en": "Arastas · Search Cliffside for Evening Bell — Exalted Orb (×3)",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_8b:main:3",
+    "label": "Arastas · Torvian'ı öldür",
+    "en": "Arastas · Kill Torvian",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_8b:main:4",
+    "label": "Arastas · The Excavation'a git",
+    "en": "Arastas · Go to The Excavation",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_10:visited",
+    "label": "The Excavation · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "The Excavation · Reached the area"
+  },
+  {
+    "id": "act4:G4_10:main:0",
+    "label": "The Excavation · Benedictus'u öldür",
+    "en": "The Excavation · Kill Benedictus",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_10:main:1",
+    "label": "The Excavation · Tavakai ve Makoru'yu takip et",
+    "en": "The Excavation · Follow Tavakai and Makoru",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_10:main:2",
+    "label": "The Excavation · Hooded One ile konuş → Kingsmarch'a dön",
+    "en": "The Excavation · Speak to Hooded One → Return to Kingsmarch",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_11_1b:visited",
+    "label": "Ngakanu · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Ngakanu · Reached the area"
+  },
+  {
+    "id": "act4:G4_11_1b:main:0",
+    "label": "Ngakanu · Heart of the Tribe'a git",
+    "en": "Ngakanu · Go to Heart of the Tribe",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_11_2:visited",
+    "label": "Heart of the Tribe · Bölgeye ulaştım",
+    "act": "act4",
+    "en": "Heart of the Tribe · Reached the area"
+  },
+  {
+    "id": "act4:G4_11_2:side:0",
+    "label": "Heart of the Tribe · Meeting House'u ara — Rare eşyalar",
+    "en": "Heart of the Tribe · Search for Meeting House — Rare Items",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_11_2:main:1",
+    "label": "Heart of the Tribe · Tavakai ile savaş",
+    "en": "Heart of the Tribe · Fight Tavakai",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_11_2:main:2",
+    "label": "Heart of the Tribe · Tavakai ile konuş → Kingsmarch'a dön",
+    "en": "Heart of the Tribe · Speak to Tavakai → Return to Kingsmarch",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_13:visited",
+    "label": "Plunder's Point · Bölgeye ulaştım",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_13:area",
+    "label": "Plunder's Point · Bu bölgeyi tamamla.",
+    "act": "act4"
+  },
+  {
+    "id": "act4:G4_13:note:0",
+    "label": "Plunder's Point · Bölgenin çıkışı kasabaya açılır (Kingsmarch).",
+    "act": "act4"
+  },
+  {
+    "id": "interlude1:P1_Town:visited",
+    "label": "The Refuge · Bölgeye ulaştım",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_Town:area",
+    "label": "The Refuge · Bu bölgeyi tamamla.",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_1:visited",
+    "label": "Scorched Farmlands · Bölgeye ulaştım",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_1:area",
+    "label": "Scorched Farmlands · Bu bölgeyi tamamla.",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_1:note:0",
+    "label": "Scorched Farmlands · Sonraki bölge: Stones of Serle.",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_2:visited",
+    "label": "Stones of Serle · Bölgeye ulaştım",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_2:area",
+    "label": "Stones of Serle · Bu bölgeyi tamamla.",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_2:note:0",
+    "label": "Stones of Serle · Çıkmaz bölge; işin bitince kasabaya dön (The Refuge).",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_3:visited",
+    "label": "The Blackwood · Bölgeye ulaştım",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_3:area",
+    "label": "The Blackwood · Bu bölgeyi tamamla.",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_3:note:0",
+    "label": "The Blackwood · Sonraki bölge: Holten.",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_4:visited",
+    "label": "Holten · Bölgeye ulaştım",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_4:area",
+    "label": "Holten · Bu bölgeyi tamamla.",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_4:note:0",
+    "label": "Holten · Sonraki bölge: Wolvenhold.",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_5:visited",
+    "label": "Wolvenhold · Bölgeye ulaştım",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_5:area",
+    "label": "Wolvenhold · Bu bölgeyi tamamla.",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_5:note:0",
+    "label": "Wolvenhold · Oswin, the Dread Warden'ı öldür: 2 silah seti pasif puanı.",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_5:note:1",
+    "label": "Wolvenhold · Çıkmaz bölge; işin bitince kasabaya dön (The Refuge).",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_6:visited",
+    "label": "Holten Estate · Bölgeye ulaştım",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_6:area",
+    "label": "Holten Estate · Bu bölgeyi tamamla.",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude1:P1_6:note:0",
+    "label": "Holten Estate · Çıkmaz bölge; işin bitince kasabaya dön (The Refuge).",
+    "act": "interlude1"
+  },
+  {
+    "id": "interlude2:P2_Town:visited",
+    "label": "The Khari Bazaar · Bölgeye ulaştım",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_Town:area",
+    "label": "The Khari Bazaar · Bu bölgeyi tamamla.",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_1:visited",
+    "label": "The Khari Crossing · Bölgeye ulaştım",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_1:area",
+    "label": "The Khari Crossing · Bu bölgeyi tamamla.",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_1:note:0",
+    "label": "The Khari Crossing · Molten Shrine: %5 artmış max Life.",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_1:note:1",
+    "label": "The Khari Crossing · Akthi, the Final Sting ve Anundr, the Sandworm'ü öldür, Risu ile konuş: 2 silah seti pasif puanı.",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_1:note:2",
+    "label": "The Khari Crossing · Sonraki bölge: Pools of Khatal.",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_2:visited",
+    "label": "Pools of Khatal · Bölgeye ulaştım",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_2:area",
+    "label": "Pools of Khatal · Bu bölgeyi tamamla.",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_2:note:0",
+    "label": "Pools of Khatal · Sonraki bölge: Sel Khari Sanctuary.",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_3:visited",
+    "label": "Sel Khari Sanctuary · Bölgeye ulaştım",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_3:area",
+    "label": "Sel Khari Sanctuary · Bu bölgeyi tamamla.",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_3:note:0",
+    "label": "Sel Khari Sanctuary · Çıkmaz bölge; işin bitince kasabaya dön (The Khari Bazaar).",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_5:visited",
+    "label": "The Galai Gates · Bölgeye ulaştım",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_5:area",
+    "label": "The Galai Gates · Bu bölgeyi tamamla.",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_5:note:0",
+    "label": "The Galai Gates · Sonraki bölge: Qimah.",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_6:visited",
+    "label": "Qimah · Bölgeye ulaştım",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_6:area",
+    "label": "Qimah · Bu bölgeyi tamamla.",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_6:note:0",
+    "label": "Qimah · Yedi sütundan birinin lütfunu seç: özellik, savunma, hareket hızı, direnç gibi (sonradan değiştirilebilir).",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_6:note:1",
+    "label": "Qimah · Sonraki bölge: Qimah Reservoir.",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_7:visited",
+    "label": "Qimah Reservoir · Bölgeye ulaştım",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_7:area",
+    "label": "Qimah Reservoir · Bu bölgeyi tamamla.",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude2:P2_7:note:0",
+    "label": "Qimah Reservoir · Çıkmaz bölge; işin bitince kasabaya dön (The Khari Bazaar).",
+    "act": "interlude2"
+  },
+  {
+    "id": "interlude3:P3_Town:visited",
+    "label": "The Glade · Bölgeye ulaştım",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_Town:area",
+    "label": "The Glade · Bu bölgeyi tamamla.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_1:visited",
+    "label": "Ashen Forest · Bölgeye ulaştım",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_1:area",
+    "label": "Ashen Forest · Bu bölgeyi tamamla.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_1:note:0",
+    "label": "Ashen Forest · Sonraki bölge: Kriar Village.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_2:visited",
+    "label": "Kriar Village · Bölgeye ulaştım",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_2:area",
+    "label": "Kriar Village · Bu bölgeyi tamamla.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_2:note:0",
+    "label": "Kriar Village · Lythara, the Wayward Spear'ı öldür: +40 Spirit.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_2:note:1",
+    "label": "Kriar Village · Sonraki bölge: Glacial Tarn.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_3:visited",
+    "label": "Glacial Tarn · Bölgeye ulaştım",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_3:area",
+    "label": "Glacial Tarn · Bu bölgeyi tamamla.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_3:note:0",
+    "label": "Glacial Tarn · Sonraki bölge: Howling Caves.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_4:visited",
+    "label": "Howling Caves · Bölgeye ulaştım",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_4:area",
+    "label": "Howling Caves · Bu bölgeyi tamamla.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_4:note:0",
+    "label": "Howling Caves · The Abominable Yeti'yi öldür, Hilda ile konuş: 2 silah seti pasif puanı.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_4:note:1",
+    "label": "Howling Caves · Çıkmaz bölge; işin bitince kasabaya dön (The Glade).",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_5:visited",
+    "label": "Kriar Peaks · Bölgeye ulaştım",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_5:area",
+    "label": "Kriar Peaks · Bu bölgeyi tamamla.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_5:note:0",
+    "label": "Kriar Peaks · Sonraki bölge: Etched Ravine.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_6:visited",
+    "label": "Etched Ravine · Bölgeye ulaştım",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_6:area",
+    "label": "Etched Ravine · Bu bölgeyi tamamla.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_6:note:0",
+    "label": "Etched Ravine · Sonraki bölge: The Cuachic Vault.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_7:visited",
+    "label": "The Cuachic Vault · Bölgeye ulaştım",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_7:area",
+    "label": "The Cuachic Vault · Bu bölgeyi tamamla.",
+    "act": "interlude3"
+  },
+  {
+    "id": "interlude3:P3_7:note:0",
+    "label": "The Cuachic Vault · Çıkmaz bölge; işin bitince kasabaya dön (The Glade).",
+    "act": "interlude3"
+  }
+]

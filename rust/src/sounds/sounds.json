@@ -1,0 +1,320 @@
+[
+ {
+  "id": "zil",
+  "tr": "Zil",
+  "en": "Bell",
+  "style": "klasik"
+ },
+ {
+  "id": "ikili",
+  "tr": "İkili zil",
+  "en": "Double bell",
+  "style": "klasik"
+ },
+ {
+  "id": "kristal",
+  "tr": "Kristal",
+  "en": "Crystal",
+  "style": "klasik"
+ },
+ {
+  "id": "damla",
+  "tr": "Damla",
+  "en": "Drop",
+  "style": "klasik"
+ },
+ {
+  "id": "pirilti",
+  "tr": "Pırıltı",
+  "en": "Sparkle",
+  "style": "klasik"
+ },
+ {
+  "id": "yukari",
+  "tr": "Arp yukarı",
+  "en": "Rising arp",
+  "style": "klasik"
+ },
+ {
+  "id": "asagi",
+  "tr": "Arp aşağı",
+  "en": "Falling arp",
+  "style": "klasik"
+ },
+ {
+  "id": "altin",
+  "tr": "Altın para",
+  "en": "Gold coin",
+  "style": "klasik"
+ },
+ {
+  "id": "run",
+  "tr": "Rün",
+  "en": "Rune",
+  "style": "klasik"
+ },
+ {
+  "id": "gong",
+  "tr": "Kısa gong",
+  "en": "Short gong",
+  "style": "klasik"
+ },
+ {
+  "id": "tik",
+  "tr": "Tık",
+  "en": "Tick",
+  "style": "klasik"
+ },
+ {
+  "id": "bip",
+  "tr": "Çift bip",
+  "en": "Double beep",
+  "style": "klasik"
+ },
+ {
+  "id": "uyari",
+  "tr": "Uyarı",
+  "en": "Warning",
+  "style": "klasik"
+ },
+ {
+  "id": "zafer",
+  "tr": "Zafer",
+  "en": "Fanfare",
+  "style": "klasik"
+ },
+ {
+  "id": "yumusak",
+  "tr": "Yumuşak",
+  "en": "Soft",
+  "style": "klasik"
+ },
+ {
+  "id": "r_sabah",
+  "tr": "Sabah",
+  "en": "Morning",
+  "style": "relax"
+ },
+ {
+  "id": "r_yagmur",
+  "tr": "Yağmur",
+  "en": "Rain",
+  "style": "relax"
+ },
+ {
+  "id": "r_ruzgar",
+  "tr": "Rüzgar çanı",
+  "en": "Wind chime",
+  "style": "relax"
+ },
+ {
+  "id": "r_marimba",
+  "tr": "Marimba",
+  "en": "Marimba",
+  "style": "relax"
+ },
+ {
+  "id": "r_kalimba",
+  "tr": "Kalimba",
+  "en": "Kalimba",
+  "style": "relax"
+ },
+ {
+  "id": "r_bulut",
+  "tr": "Bulut",
+  "en": "Cloud",
+  "style": "relax"
+ },
+ {
+  "id": "r_kase",
+  "tr": "Şarkı söyleyen kase",
+  "en": "Singing bowl",
+  "style": "relax"
+ },
+ {
+  "id": "r_su",
+  "tr": "Su kabarcığı",
+  "en": "Bubbles",
+  "style": "relax"
+ },
+ {
+  "id": "r_gunbatimi",
+  "tr": "Gün batımı",
+  "en": "Sunset",
+  "style": "relax"
+ },
+ {
+  "id": "r_harp",
+  "tr": "Arp (çalgı)",
+  "en": "Harp",
+  "style": "relax"
+ },
+ {
+  "id": "r_nefes",
+  "tr": "Nefes",
+  "en": "Breath",
+  "style": "relax"
+ },
+ {
+  "id": "r_zen",
+  "tr": "Zen",
+  "en": "Zen",
+  "style": "relax"
+ },
+ {
+  "id": "g_kilise",
+  "tr": "Kilise çanı",
+  "en": "Church bell",
+  "style": "gotik"
+ },
+ {
+  "id": "g_org",
+  "tr": "Org akoru",
+  "en": "Organ chord",
+  "style": "gotik"
+ },
+ {
+  "id": "g_kadans",
+  "tr": "Org kadansı",
+  "en": "Organ cadence",
+  "style": "gotik"
+ },
+ {
+  "id": "g_kule",
+  "tr": "Kule saati",
+  "en": "Clock tower",
+  "style": "gotik"
+ },
+ {
+  "id": "g_mezar",
+  "tr": "Mezarlık",
+  "en": "Graveyard",
+  "style": "gotik"
+ },
+ {
+  "id": "g_koro",
+  "tr": "Koro",
+  "en": "Choir",
+  "style": "gotik"
+ },
+ {
+  "id": "g_kanayi",
+  "tr": "Kan ayı",
+  "en": "Blood moon",
+  "style": "gotik"
+ },
+ {
+  "id": "g_zincir",
+  "tr": "Zincir",
+  "en": "Chains",
+  "style": "gotik"
+ },
+ {
+  "id": "g_hayalet",
+  "tr": "Hayalet",
+  "en": "Ghost",
+  "style": "gotik"
+ },
+ {
+  "id": "g_klavsen",
+  "tr": "Klavsen",
+  "en": "Harpsichord",
+  "style": "gotik"
+ },
+ {
+  "id": "g_gong",
+  "tr": "Karanlık gong",
+  "en": "Dark gong",
+  "style": "gotik"
+ },
+ {
+  "id": "g_vaal",
+  "tr": "Vaal",
+  "en": "Vaal",
+  "style": "gotik"
+ },
+ {
+  "id": "v_kick",
+  "tr": "Hard kick",
+  "en": "Hard kick",
+  "style": "rave"
+ },
+ {
+  "id": "v_gabber",
+  "tr": "Gabber",
+  "en": "Gabber",
+  "style": "rave"
+ },
+ {
+  "id": "v_rumble",
+  "tr": "Rumble",
+  "en": "Rumble",
+  "style": "rave"
+ },
+ {
+  "id": "v_acid",
+  "tr": "Acid 303",
+  "en": "Acid 303",
+  "style": "rave"
+ },
+ {
+  "id": "v_hoover",
+  "tr": "Hoover",
+  "en": "Hoover",
+  "style": "rave"
+ },
+ {
+  "id": "v_stab",
+  "tr": "Endüstriyel stab",
+  "en": "Industrial stab",
+  "style": "rave"
+ },
+ {
+  "id": "v_lazer",
+  "tr": "Lazer",
+  "en": "Laser",
+  "style": "rave"
+ },
+ {
+  "id": "v_siren",
+  "tr": "Rave sireni",
+  "en": "Rave siren",
+  "style": "rave"
+ },
+ {
+  "id": "v_alarm",
+  "tr": "Alarm",
+  "en": "Alarm",
+  "style": "rave"
+ },
+ {
+  "id": "v_hat",
+  "tr": "Hi-hat rulosu",
+  "en": "Hi-hat roll",
+  "style": "rave"
+ },
+ {
+  "id": "v_reese",
+  "tr": "Reese bas",
+  "en": "Reese bass",
+  "style": "rave"
+ },
+ {
+  "id": "v_glitch",
+  "tr": "Glitch",
+  "en": "Glitch",
+  "style": "rave"
+ },
+ {
+  "id": "v_korna",
+  "tr": "Rave kornası",
+  "en": "Rave air horn",
+  "style": "rave"
+ },
+ {
+  "id": "v_drop",
+  "tr": "Drop",
+  "en": "Drop",
+  "style": "rave"
+ }
+]

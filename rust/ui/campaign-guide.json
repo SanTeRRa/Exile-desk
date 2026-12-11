@@ -1,0 +1,611 @@
+{
+  "_format": "zone key -> { note?, sections: [{ after?, steps: [{ en, tr, optional?, rewards? }] }] }. [[Zone]] = zone link, ' -> ' = arrow. League Mechanic steps come from campaign-mechanic.json.",
+  "clearfell encampment": {
+    "sections": [
+      { "steps": [ { "en": "Speak to Renly -> Go to [[Clearfell]]", "tr": "Renly ile konuş -> [[Clearfell]]'e git" } ] },
+      { "after": "The Red Vale", "steps": [ { "en": "Speak to Renly -> Return to [[The Grelwood]]", "tr": "Renly ile konuş -> [[The Grelwood]]'a dön" } ] }
+    ]
+  },
+  "clearfell": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Beira", "tr": "Beira'yı öldür", "optional": true, "rewards": ["+10% Cold Resistance"] },
+        { "en": "Clear [[Mud Burrow]]", "tr": "[[Mud Burrow]]'u temizle", "optional": true, "rewards": ["Support Gem (1)"] },
+        { "en": "Search for Campsite", "tr": "Kamp alanını ara", "optional": true, "rewards": ["Skill Gem (1)"] },
+        { "en": "Go to [[The Grelwood]]", "tr": "[[The Grelwood]]'a git" }
+      ] }
+    ]
+  },
+  "mud burrow": {
+    "note": { "en": "Skip unless you want rewards", "tr": "Ödül istemiyorsan atla" },
+    "sections": [
+      { "steps": [ { "en": "Kill Devourer", "tr": "Devourer'ı öldür", "optional": true, "rewards": ["Support Gem (1)"] } ] }
+    ]
+  },
+  "the grelwood": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Brambleghast", "tr": "Brambleghast'ı öldür", "optional": true, "rewards": ["Skill Gem (1)"] },
+        { "en": "Kill Forgotten Witch", "tr": "Forgotten Witch'i öldür", "optional": true, "rewards": ["Support Gem (1)"] },
+        { "en": "Go to [[The Red Vale]]", "tr": "[[The Red Vale]]'e git" }
+      ] },
+      { "after": "The Red Vale", "steps": [
+        { "en": "Visit Tree of Souls -> Place Runed Spikes", "tr": "Tree of Souls'a git -> Runed Spikes'ı yerleştir" },
+        { "en": "Go to [[The Grim Tangle]]", "tr": "[[The Grim Tangle]]'a git" }
+      ] }
+    ]
+  },
+  "the red vale": {
+    "sections": [
+      { "steps": [
+        { "en": "Activate 3 Obelisks of Rust", "tr": "3 Obelisk of Rust'ı etkinleştir" },
+        { "en": "Kill Rust King", "tr": "Rust King'i öldür" },
+        { "en": "Return to town", "tr": "Kasabaya dön" }
+      ] }
+    ]
+  },
+  "the grim tangle": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Ervig", "tr": "Ervig'i öldür", "optional": true, "rewards": ["Support Gem (1)"] },
+        { "en": "Go to [[Cemetery of the Eternals]]", "tr": "[[Cemetery of the Eternals]]'a git" }
+      ] }
+    ]
+  },
+  "cemetery of the eternals": {
+    "sections": [
+      { "steps": [
+        { "en": "Search edges for Ancient Ruins", "tr": "Kenarlarda Ancient Ruins'i ara", "optional": true, "rewards": [{ "en": "Iron Ring or Lazuli Ring", "tr": "Iron Ring ya da Lazuli Ring" }] },
+        { "en": "Clear [[Mausoleum of the Praetor]] and [[Tomb of the Consort]]", "tr": "[[Mausoleum of the Praetor]] ve [[Tomb of the Consort]]'u temizle" },
+        { "en": "Kill Lachlann", "tr": "Lachlann'ı öldür" },
+        { "en": "Go to [[Hunting Grounds]]", "tr": "[[Hunting Grounds]]'a git" }
+      ] }
+    ]
+  },
+  "mausoleum of the praetor": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Draven", "tr": "Draven'ı öldür" },
+        { "en": "Return to [[Cemetery of the Eternals]]", "tr": "[[Cemetery of the Eternals]]'a dön" }
+      ] }
+    ]
+  },
+  "tomb of the consort": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Haunted Treasure", "tr": "Haunted Treasure'ı ara", "optional": true, "rewards": ["Support Gem (1)"] },
+        { "en": "Kill Asinia", "tr": "Asinia'yı öldür" },
+        { "en": "Return to [[Cemetery of the Eternals]]", "tr": "[[Cemetery of the Eternals]]'a dön" }
+      ] }
+    ]
+  },
+  "hunting grounds": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Crowbell", "tr": "Crowbell'i öldür", "optional": true, "rewards": [{ "en": "2 Passives", "tr": "2 pasif puan" }] },
+        { "en": "Search edges for Dryadic Ritual", "tr": "Kenarlarda Dryadic Ritual'ı ara", "optional": true, "rewards": ["Support Gem (1)"] },
+        { "en": "Go to [[Freythorn]]", "tr": "[[Freythorn]]'a git" }
+      ] },
+      { "after": "Freythorn", "steps": [ { "en": "Go to [[Ogham Farmlands]]", "tr": "[[Ogham Farmlands]]'e git" } ] }
+    ]
+  },
+  "freythorn": {
+    "sections": [
+      { "steps": [
+        { "en": "Activate 3 Ritual Altars", "tr": "3 Ritual Altar'ı etkinleştir" },
+        { "en": "Kill King in the Mists", "tr": "King in the Mists'i öldür", "rewards": ["+30 Spirit", "Spirit Gem (4)"] },
+        { "en": "Return to [[Hunting Grounds]]", "tr": "[[Hunting Grounds]]'a dön" }
+      ] }
+    ]
+  },
+  "ogham farmlands": {
+    "note": { "en": "Complete [[Freythorn]] first", "tr": "Önce [[Freythorn]]'u bitir" },
+    "sections": [
+      { "steps": [
+        { "en": "Search for Lost Lute", "tr": "Lost Lute'u ara", "optional": true, "rewards": [{ "en": "2 Passives", "tr": "2 pasif puan" }] },
+        { "en": "Go to [[Ogham Village]]", "tr": "[[Ogham Village]]'a git" }
+      ] }
+    ]
+  },
+  "ogham village": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Smithing Tools", "tr": "Smithing Tools'u ara", "optional": true, "rewards": [{ "en": "Unlocks Salvage Bench", "tr": "Salvage Bench açılır" }, "Artificer's Orb", "Blank Rune"] },
+        { "en": "Kill Executioner", "tr": "Executioner'ı öldür" },
+        { "en": "Go to [[The Manor Ramparts]]", "tr": "[[The Manor Ramparts]]'a git" }
+      ] }
+    ]
+  },
+  "the manor ramparts": {
+    "sections": [
+      { "steps": [
+        { "en": "Return to town -> Speak to Leitis", "tr": "Kasabaya dön -> Leitis ile konuş", "optional": true, "rewards": ["Skill Gem (5)"] },
+        { "en": "Search edges for Gallows", "tr": "Kenarlarda Gallows'u ara", "optional": true, "rewards": ["Support Gem (1)"] },
+        { "en": "Go to [[Ogham Manor]]", "tr": "[[Ogham Manor]]'a git" }
+      ] }
+    ]
+  },
+  "ogham manor": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Candlemass (first floor)", "tr": "Candlemass'ı öldür (ilk kat)", "optional": true, "rewards": ["+20 to Maximum Life"] },
+        { "en": "Kill Count Geonor", "tr": "Count Geonor'u öldür" },
+        { "en": "Return to town -> Speak to Hooded One", "tr": "Kasabaya dön -> Hooded One ile konuş" }
+      ] }
+    ]
+  },
+  "the ardura caravan": {
+    "sections": [
+      { "title": { "en": "Route", "tr": "Rota" }, "numbered": true, "steps": [
+        { "en": "[[Mawdun Quarry]] -> [[Mawdun Mine]]", "tr": "[[Mawdun Quarry]] -> [[Mawdun Mine]]" },
+        { "en": "[[Traitor's Passage]] -> [[The Halani Gates]]", "tr": "[[Traitor's Passage]] -> [[The Halani Gates]]" },
+        { "en": "[[Mastodon Badlands]] -> [[The Bone Pits]]", "tr": "[[Mastodon Badlands]] -> [[The Bone Pits]]" },
+        { "en": "[[Keth]] -> [[Buried Shrines]]", "tr": "[[Keth]] -> [[Buried Shrines]]" },
+        { "en": "[[Valley of the Titans]] -> [[The Titan Grotto]]", "tr": "[[Valley of the Titans]] -> [[The Titan Grotto]]" },
+        { "en": "[[Deshar]] -> [[The Spires of Deshar]]", "tr": "[[Deshar]] -> [[The Spires of Deshar]]" },
+        { "en": "[[Dreadnought]] -> [[Sandswept Marsh]]", "tr": "[[Dreadnought]] -> [[Sandswept Marsh]]" }
+      ] }
+    ]
+  },
+  "vastiri outskirts": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Rathbreaker", "tr": "Rathbreaker'ı öldür", "rewards": ["Skill Gem (5)"] },
+        { "en": "Return to Camp -> Speak to Zarka", "tr": "Kampa dön -> Zarka ile konuş" },
+        { "en": "Enter [[The Ardura Caravan]]", "tr": "[[The Ardura Caravan]]'a gir" }
+      ] }
+    ]
+  },
+  "traitor's passage": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Balbala", "tr": "Balbala'yı öldür", "optional": true, "rewards": ["Djinn Barya"] },
+        { "en": "Go to [[The Halani Gates]]", "tr": "[[The Halani Gates]]'e git" }
+      ] }
+    ]
+  },
+  "the halani gates": {
+    "sections": [
+      { "steps": [
+        { "en": "Escort Asala through 3 gates", "tr": "Asala'ya 3 kapı boyunca eşlik et" },
+        { "en": "Fight Jamanra -> Take Stairs", "tr": "Jamanra ile savaş -> Merdivenlerden çık", "rewards": ["Skill Gem (7)"] },
+        { "en": "Return to [[The Ardura Caravan]] -> Speak to Zarka and Asala", "tr": "[[The Ardura Caravan]]'a dön -> Zarka ve Asala ile konuş" }
+      ] }
+    ]
+  },
+  "keth": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Kabala", "tr": "Kabala'yı öldür", "optional": true, "rewards": [{ "en": "2 Passives", "tr": "2 pasif puan" }] },
+        { "en": "Search for Abandoned Prayer", "tr": "Abandoned Prayer'ı ara", "optional": true, "rewards": ["Magic Amulet"] },
+        { "en": "Go to [[The Lost City]]", "tr": "[[The Lost City]]'ye git" }
+      ] }
+    ]
+  },
+  "the lost city": {
+    "note": { "en": "Kabala Clan Relic also drops in [[Buried Shrines]]", "tr": "Kabala Clan Relic [[Buried Shrines]]'da da düşer" },
+    "sections": [
+      { "steps": [
+        { "en": "Search for Golden Tomb", "tr": "Golden Tomb'u ara", "optional": true, "rewards": ["Spirit Gem (6)"] },
+        { "en": "Go to [[Buried Shrines]]", "tr": "[[Buried Shrines]]'a git" }
+      ] }
+    ]
+  },
+  "buried shrines": {
+    "note": { "en": "Pick Fire Resistance Ring (Azarian deals Fire Damage)", "tr": "Fire Resistance yüzüğünü seç (Azarian ateş hasarı vurur)" },
+    "sections": [
+      { "steps": [
+        { "en": "Search for Elemental Shrine", "tr": "Elemental Shrine'ı ara", "optional": true, "rewards": ["Resistance Ring"] },
+        { "en": "Kill Azarian -> Speak to Water Goddess", "tr": "Azarian'ı öldür -> Water Goddess ile konuş", "rewards": ["Support Gem (2)"] },
+        { "en": "Return to [[The Ardura Caravan]] -> Speak to Zarka", "tr": "[[The Ardura Caravan]]'a dön -> Zarka ile konuş" }
+      ] }
+    ]
+  },
+  "mastodon badlands": {
+    "sections": [
+      { "steps": [
+        { "en": "Search edges for Effigy", "tr": "Kenarlarda Effigy'yi ara", "optional": true, "rewards": ["Support Gem (2)"] },
+        { "en": "Go to [[The Bone Pits]]", "tr": "[[The Bone Pits]]'e git" }
+      ] }
+    ]
+  },
+  "the bone pits": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Iktab & Ekbab", "tr": "Iktab ve Ekbab'ı öldür", "rewards": ["Support Gem (2)"] },
+        { "en": "Return to [[The Ardura Caravan]] -> Speak to Zarka", "tr": "[[The Ardura Caravan]]'a dön -> Zarka ile konuş" }
+      ] }
+    ]
+  },
+  "valley of the titans": {
+    "sections": [
+      { "steps": [
+        { "en": "Find Relic Altar (Kabala/Sun Clan Relics Required)", "tr": "Relic Altar'ı bul (Kabala/Sun Clan Relic gerekir)", "optional": true, "rewards": ["+1 Charm Slot"] },
+        { "en": "Activate 3 Ancient Seals", "tr": "3 Ancient Seal'ı etkinleştir" },
+        { "en": "Go to [[The Titan Grotto]]", "tr": "[[The Titan Grotto]]'ya git" }
+      ] }
+    ]
+  },
+  "the titan grotto": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Titan's Sword", "tr": "Titan's Sword'u ara", "optional": true, "rewards": ["Lesser Rune"] },
+        { "en": "Kill Zalmarath -> Pick Flame Ruby", "tr": "Zalmarath'ı öldür -> Flame Ruby'yi al", "rewards": ["Support Gem (2)"] },
+        { "en": "Return to [[The Ardura Caravan]] -> Speak to Zarka", "tr": "[[The Ardura Caravan]]'a dön -> Zarka ile konuş" }
+      ] }
+    ]
+  },
+  "deshar": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Unremembered Skeleton", "tr": "Unremembered Skeleton'ı ara", "optional": true, "rewards": ["Artificer's Orb"] },
+        { "en": "Find Fallen Dekhara", "tr": "Fallen Dekhara'yı bul", "optional": true, "rewards": [{ "en": "2 Passives", "tr": "2 pasif puan" }] },
+        { "en": "Go to [[Path of Mourning]]", "tr": "[[Path of Mourning]]'e git" }
+      ] }
+    ]
+  },
+  "path of mourning": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Hushed Urn", "tr": "Hushed Urn'ü ara", "optional": true, "rewards": ["Support Gem (2)"] },
+        { "en": "Go to [[The Spires of Deshar]]", "tr": "[[The Spires of Deshar]]'a git" }
+      ] }
+    ]
+  },
+  "the spires of deshar": {
+    "sections": [
+      { "steps": [
+        { "en": "Find Sisters of Garukhan", "tr": "Sisters of Garukhan'ı bul", "optional": true, "rewards": ["+10% Lightning Resistance"] },
+        { "en": "Kill Tor Gul", "tr": "Tor Gul'ü öldür" },
+        { "en": "Return to [[The Ardura Caravan]] -> Speak to Asala", "tr": "[[The Ardura Caravan]]'a dön -> Asala ile konuş" }
+      ] }
+    ]
+  },
+  "mawdun quarry": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Faridun War Cache", "tr": "Faridun War Cache'i ara", "optional": true, "rewards": ["Artificer's Orb"] },
+        { "en": "Go to [[Mawdun Mine]]", "tr": "[[Mawdun Mine]]'a git" }
+      ] }
+    ]
+  },
+  "mawdun mine": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Rudja", "tr": "Rudja'yı öldür" },
+        { "en": "Free Risu", "tr": "Risu'yu kurtar" },
+        { "en": "Return to [[The Ardura Caravan]] -> Speak to Risu", "tr": "[[The Ardura Caravan]]'a dön -> Risu ile konuş" }
+      ] }
+    ]
+  },
+  "the dreadnought": {
+    "note": { "en": "Good area to farm xp/gear", "tr": "XP/ekipman kasmak için iyi bölge" },
+    "sections": [
+      { "steps": [
+        { "en": "Kill Jamanra", "tr": "Jamanra'yı öldür" },
+        { "en": "Return to [[The Ardura Caravan]] -> Speak to Hooded One", "tr": "[[The Ardura Caravan]]'a dön -> Hooded One ile konuş" }
+      ] }
+    ]
+  },
+  "ziggurat encampment": {
+    "sections": [
+      { "steps": [ { "en": "Speak to NPCs -> Go to [[Jungle Ruins]]", "tr": "NPC'lerle konuş -> [[Jungle Ruins]]'e git" } ] },
+      { "after": "The Matlan Waterways", "steps": [ { "en": "Speak to Alva -> Go to [[The Drowned City]]", "tr": "Alva ile konuş -> [[The Drowned City]]'ye git" } ] },
+      { "after": "Apex of Filth", "steps": [ { "en": "Speak to Alva -> Go to [[Temple of Kopec]]", "tr": "Alva ile konuş -> [[Temple of Kopec]]'e git" } ] },
+      { "after": "Temple of Kopec", "steps": [ { "en": "Follow Alva in the past -> Go to [[Utzaal]]", "tr": "Geçmişte Alva'yı takip et -> [[Utzaal]]'a git" } ] }
+    ]
+  },
+  "sandswept marsh": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Rootdredge", "tr": "Rootdredge'i öldür", "optional": true, "rewards": ["Skill Gem (9)"] },
+        { "en": "Search for Orok Campfire", "tr": "Orok Campfire'ı ara", "optional": true, "rewards": ["Lesser Jeweller's Orb"] },
+        { "en": "Find Corpse at Hanging Tree", "tr": "Hanging Tree'deki cesedi bul", "optional": true, "rewards": ["Magic Ring"] },
+        { "en": "Enter [[Ziggurat Encampment]]", "tr": "[[Ziggurat Encampment]]'a gir" }
+      ] }
+    ]
+  },
+  "infested barrens": {
+    "sections": [
+      { "steps": [
+        { "en": "Find Troubled Camp", "tr": "Troubled Camp'ı bul", "optional": true, "rewards": [{ "en": "Vendor", "tr": "Satıcı" }, { "en": "Rare Items", "tr": "Rare eşyalar" }] },
+        { "en": "Go to [[Chimeral Wetlands]]", "tr": "[[Chimeral Wetlands]]'e git" }
+      ] }
+    ]
+  },
+  "the matlan waterways": {
+    "sections": [
+      { "steps": [
+        { "en": "Find Narag's Hut", "tr": "Narag's Hut'ı bul", "optional": true, "rewards": [{ "en": "Rare Weapon", "tr": "Rare silah" }] },
+        { "en": "Drain water-filled sections", "tr": "Su dolu bölümleri boşalt" },
+        { "en": "Clear [[The Azak Bog]] (XP / Gear)", "tr": "[[The Azak Bog]]'u temizle (XP / ekipman)", "optional": true, "rewards": ["+30 Spirit", "Spirit Gem (10)"] },
+        { "en": "Return to [[Ziggurat Encampment]]", "tr": "[[Ziggurat Encampment]]'a dön" }
+      ] }
+    ]
+  },
+  "jungle ruins": {
+    "note": { "en": "Make sure to get waypoint", "tr": "Waypoint'i almayı unutma" },
+    "sections": [
+      { "steps": [
+        { "en": "Find Troubled Camp", "tr": "Troubled Camp'ı bul", "optional": true, "rewards": [{ "en": "Vendor", "tr": "Satıcı" }, { "en": "Rare Items", "tr": "Rare eşyalar" }] },
+        { "en": "Kill Mighty Silverfist", "tr": "Mighty Silverfist'i öldür", "optional": true, "rewards": [{ "en": "2 Passives", "tr": "2 pasif puan" }] },
+        { "en": "Go to [[Infested Barrens]]", "tr": "[[Infested Barrens]]'a git" }
+      ] },
+      { "after": "Jiquani's Sanctum", "steps": [
+        { "en": "Activate Stone Altar -> Go to [[The Matlan Waterways]]", "tr": "Stone Altar'ı etkinleştir -> [[The Matlan Waterways]]'e git" }
+      ] }
+    ]
+  },
+  "the venom crypts": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Corpse-snake Venom", "tr": "Corpse-snake Venom'u ara", "optional": true, "rewards": ["Artificer's Orb", { "en": "Choose one:", "tr": "Birini seç:" }, "25% Stun Threshold", "30% Mana Regeneration Rate", "25% Elemental Ailment Threshold"] },
+        { "en": "Return to [[Jungle Ruins]]", "tr": "[[Jungle Ruins]]'e dön" }
+      ] }
+    ]
+  },
+  "chimeral wetlands": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Xyclucian", "tr": "Xyclucian'ı öldür" },
+        { "en": "Loot Ultimatum Quest Item", "tr": "Ultimatum görev eşyasını al" },
+        { "en": "Go to [[Jiquani's Machinarium]]", "tr": "[[Jiquani's Machinarium]]'a git" }
+      ] }
+    ]
+  },
+  "jiquani's machinarium": {
+    "note": { "en": "Need 2 Small Soul Core", "tr": "2 Small Soul Core gerekir" },
+    "sections": [
+      { "steps": [
+        { "en": "Kill Blackjaw (1 Extra Small Soul Core)", "tr": "Blackjaw'ı öldür (1 ekstra Small Soul Core)", "optional": true, "rewards": ["+10% Fire Resistance"] },
+        { "en": "Unlock areas using Soul Cores", "tr": "Soul Core'larla alanları aç" },
+        { "en": "Go to [[Jiquani's Sanctum]]", "tr": "[[Jiquani's Sanctum]]'a git" }
+      ] }
+    ]
+  },
+  "jiquani's sanctum": {
+    "sections": [
+      { "steps": [
+        { "en": "Activate 2 Generators using Medium Soul Cores", "tr": "Medium Soul Core'larla 2 Generator'ı etkinleştir" },
+        { "en": "Kill Zicoatl", "tr": "Zicoatl'ı öldür" },
+        { "en": "Loot Large Soul Core", "tr": "Large Soul Core'u al" },
+        { "en": "Return to [[Jungle Ruins]]", "tr": "[[Jungle Ruins]]'e dön" }
+      ] }
+    ]
+  },
+  "the azak bog": {
+    "note": { "en": "Good area to farm XP / Gear", "tr": "XP/ekipman kasmak için iyi bölge" },
+    "sections": [
+      { "steps": [
+        { "en": "Kill Ignagduk", "tr": "Ignagduk'u öldür", "optional": true, "rewards": ["+30 Spirit", "Spirit Gem (10)"] }
+      ] }
+    ]
+  },
+  "the drowned city": {
+    "sections": [
+      { "steps": [
+        { "en": "Clear [[The Molten Vault]]", "tr": "[[The Molten Vault]]'u temizle", "optional": true, "rewards": ["Skill Gem (10)", { "en": "Unlocks Reforging Bench", "tr": "Reforging Bench açılır" }] },
+        { "en": "Go to [[Apex of Filth]]", "tr": "[[Apex of Filth]]'e git" }
+      ] }
+    ]
+  },
+  "the molten vault": {
+    "note": { "en": "Mektul has a 4 min timer", "tr": "Mektul'un 4 dakikalık süresi var" },
+    "sections": [
+      { "steps": [
+        { "en": "Kill Mektul", "tr": "Mektul'u öldür", "optional": true, "rewards": ["Skill Gem (10)", { "en": "Unlocks Reforging Bench", "tr": "Reforging Bench açılır" }] },
+        { "en": "Return to [[The Drowned City]]", "tr": "[[The Drowned City]]'ye dön" }
+      ] }
+    ]
+  },
+  "apex of filth": {
+    "sections": [
+      { "steps": [
+        { "en": "Clear until Red, Green & Blue Mushrooms drop -> Place in Cauldron", "tr": "Kırmızı, yeşil ve mavi mantar düşene kadar temizle -> Kazana koy", "optional": true, "rewards": ["Life Flask", "Mana Flask"] },
+        { "en": "Kill Queen of Filth", "tr": "Queen of Filth'i öldür" },
+        { "en": "Loot Temple Door Idol -> Return to [[Ziggurat Encampment]]", "tr": "Temple Door Idol'ü al -> [[Ziggurat Encampment]]'a dön" }
+      ] }
+    ]
+  },
+  "temple of kopec": {
+    "sections": [
+      { "steps": [
+        { "en": "Search corners for stairs -> Ascend to top floor", "tr": "Köşelerde merdiven ara -> En üst kata çık" },
+        { "en": "Kill Ketzuli", "tr": "Ketzuli'yi öldür" },
+        { "en": "Speak to Alva -> Return to [[Ziggurat Encampment]]", "tr": "Alva ile konuş -> [[Ziggurat Encampment]]'a dön" }
+      ] }
+    ]
+  },
+  "utzaal": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Peculiar Fortunes", "tr": "Peculiar Fortunes'ı ara", "optional": true, "rewards": ["Gold"] },
+        { "en": "Find the Chaos Statue", "tr": "Chaos Statue'yu bul", "optional": true, "rewards": ["Inscribed Ultimatum"] },
+        { "en": "Find Sacrificial Heart", "tr": "Sacrificial Heart'ı bul", "optional": true, "rewards": [{ "en": "2 Passives", "tr": "2 pasif puan" }] },
+        { "en": "Kill Viper Napuatzi", "tr": "Viper Napuatzi'yi öldür" },
+        { "en": "Go to [[Aggorat]]", "tr": "[[Aggorat]]'a git" }
+      ] }
+    ]
+  },
+  "aggorat": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Peculiar Fortunes", "tr": "Peculiar Fortunes'ı ara", "optional": true, "rewards": ["Gold"] },
+        { "en": "Find altar -> Place Sacrificial Heart ([[Utzaal]] Required)", "tr": "Sunağı bul -> Sacrificial Heart'ı yerleştir ([[Utzaal]] gerekir)", "optional": true, "rewards": [{ "en": "2 Passives", "tr": "2 pasif puan" }] },
+        { "en": "Go to [[The Black Chambers]]", "tr": "[[The Black Chambers]]'a git" }
+      ] }
+    ]
+  },
+  "the black chambers": {
+    "sections": [
+      { "steps": [
+        { "en": "Fight Doryani", "tr": "Doryani ile savaş" },
+        { "en": "Return to [[Ziggurat Encampment]] -> Speak to Doryani", "tr": "[[Ziggurat Encampment]]'a dön -> Doryani ile konuş" }
+      ] }
+    ]
+  },
+  "kingsmarch": {
+    "sections": [
+      { "title": { "en": "Route", "tr": "Rota" }, "numbered": true, "steps": [
+        { "en": "[[Isle of Kin]] -> [[Volcanic Warrens]]", "tr": "[[Isle of Kin]] -> [[Volcanic Warrens]]" },
+        { "en": "[[Kedge Bay]] -> [[Journey's End]]", "tr": "[[Kedge Bay]] -> [[Journey's End]]" },
+        { "en": "[[Abandoned Prison]] -> [[Solitary Confinement]]", "tr": "[[Abandoned Prison]] -> [[Solitary Confinement]]" },
+        { "en": "[[Whakapanu Island]] -> [[Singing Caverns]]", "tr": "[[Whakapanu Island]] -> [[Singing Caverns]]" },
+        { "en": "[[Shrike Island]] -> [[Eye of Hinekora]] -> [[Trial of the Ancestors]]", "tr": "[[Shrike Island]] -> [[Eye of Hinekora]] -> [[Trial of the Ancestors]]" },
+        { "en": "[[Arastas]] -> [[The Excavation]] -> [[Ngakanu]] -> [[The Refuge]]", "tr": "[[Arastas]] -> [[The Excavation]] -> [[Ngakanu]] -> [[The Refuge]]" }
+      ] }
+    ]
+  },
+  "isle of kin": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Blind Beast", "tr": "Blind Beast'i öldür", "optional": true, "rewards": ["Greater Rune"] },
+        { "en": "Find Beast Pen -> Kill Rare Beast", "tr": "Beast Pen'i bul -> Rare canavarı öldür", "optional": true, "rewards": ["Support Gem (4)"] },
+        { "en": "Search for Fossilized Formation", "tr": "Fossilized Formation'ı ara", "optional": true, "rewards": ["Lesser Jeweller's Orb"] },
+        { "en": "Search shore for Sailor's Body", "tr": "Kıyıda Sailor's Body'yi ara", "optional": true, "rewards": ["Torn Map Piece (1/4)"] },
+        { "en": "Go to [[Volcanic Warrens]]", "tr": "[[Volcanic Warrens]]'a git" }
+      ] }
+    ]
+  },
+  "volcanic warrens": {
+    "sections": [
+      { "steps": [
+        { "en": "Find Volcanic Nest -> Kill 2 Golems", "tr": "Volcanic Nest'i bul -> 2 Golem'i öldür", "optional": true, "rewards": ["Magic Ring", "Rare Ring"] },
+        { "en": "Kill Krutog", "tr": "Krutog'u öldür" },
+        { "en": "Return to ship -> Sail to [[Kedge Bay]]", "tr": "Gemiye dön -> [[Kedge Bay]]'e yelken aç" }
+      ] }
+    ]
+  },
+  "kedge bay": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Abandoned Ship", "tr": "Abandoned Ship'i ara", "optional": true, "rewards": ["Lesser Jeweller's Orb"] },
+        { "en": "Search for Dead Man's Chest", "tr": "Dead Man's Chest'i ara", "optional": true, "rewards": ["Torn Map Piece (2/4)"] },
+        { "en": "Go to [[Journey's End]]", "tr": "[[Journey's End]]'e git" }
+      ] }
+    ]
+  },
+  "journey's end": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Captain Hartlin", "tr": "Captain Hartlin'i öldür" },
+        { "en": "Loot Versium -> Speak to Dannig in [[Kingsmarch]]", "tr": "Versium'u al -> [[Kingsmarch]]'ta Dannig ile konuş" },
+        { "en": "Free Freya", "tr": "Freya'yı kurtar" },
+        { "en": "Kill Omniphobia", "tr": "Omniphobia'yı öldür", "rewards": ["Skill Gem (13)", { "en": "2 Passives", "tr": "2 pasif puan" }] },
+        { "en": "Return to ship -> Sail to [[Abandoned Prison]]", "tr": "Gemiye dön -> [[Abandoned Prison]]'a yelken aç" }
+      ] }
+    ]
+  },
+  "whakapanu island": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Crabshell Cavern -> Kill Rare Crab", "tr": "Crabshell Cavern'ı ara -> Rare yengeci öldür", "optional": true, "rewards": ["Support Gem (4)"] },
+        { "en": "Search for Petrified Pirate", "tr": "Petrified Pirate'ı ara", "optional": true, "rewards": ["Torn Map Piece (3/4)"] },
+        { "en": "Kill Great White One", "tr": "Great White One'ı öldür", "optional": true, "rewards": [{ "en": "Choose one:", "tr": "Birini seç:" }, "30% Armour, Evasion and ES", "15% Armour vs Ele., Deflec., Faster ES"] },
+        { "en": "Go to [[Singing Caverns]]", "tr": "[[Singing Caverns]]'a git" }
+      ] }
+    ]
+  },
+  "singing caverns": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Beckoning Clam", "tr": "Beckoning Clam'i ara", "optional": true, "rewards": ["Rare Pearlescent Amulet"] },
+        { "en": "Kill Diamora", "tr": "Diamora'yı öldür" },
+        { "en": "Speak to Hooded One", "tr": "Hooded One ile konuş" },
+        { "en": "Return to ship -> Sail to [[Shrike Island]]", "tr": "Gemiye dön -> [[Shrike Island]]'a yelken aç" }
+      ] }
+    ]
+  },
+  "eye of hinekora": {
+    "sections": [
+      { "steps": [
+        { "en": "Speak to Matiki and Navali", "tr": "Matiki ve Navali ile konuş" },
+        { "en": "Pass Kaom's, Maata's and Rakiata's Test", "tr": "Kaom, Maata ve Rakiata'nın sınavlarını geç" },
+        { "en": "Search for Silent Halls -> Pay your respects", "tr": "Silent Halls'u ara -> Saygını göster", "optional": true, "rewards": ["+5% to Maximum Mana"] },
+        { "en": "Go to [[Halls of the Dead]]", "tr": "[[Halls of the Dead]]'e git" }
+      ] }
+    ]
+  },
+  "halls of the dead": {
+    "sections": [
+      { "steps": [
+        { "en": "Pass Tawhoa's, Tasalio's and Ngamahu's Test", "tr": "Tawhoa, Tasalio ve Ngamahu'nun sınavlarını geç", "optional": true, "rewards": ["Blank Tattoo (×3)"] },
+        { "en": "Kill Yama", "tr": "Yama'yı öldür", "rewards": [{ "en": "2 Passives", "tr": "2 pasif puan" }] },
+        { "en": "Loot Silver Coin", "tr": "Silver Coin'i al" },
+        { "en": "Go to [[Trial of the Ancestors]]", "tr": "[[Trial of the Ancestors]]'a git" }
+      ] }
+    ]
+  },
+  "trial of the ancestors": {
+    "sections": [
+      { "steps": [
+        { "en": "Speak to Navali", "tr": "Navali ile konuş", "rewards": [{ "en": "2 Passives", "tr": "2 pasif puan" }] },
+        { "en": "Return to ship -> Sail to [[Arastas]]", "tr": "Gemiye dön -> [[Arastas]]'a yelken aç" }
+      ] }
+    ]
+  },
+  "abandoned prison": {
+    "sections": [
+      { "steps": [
+        { "en": "Clear until Chapel Key drops -> Enter Chapel", "tr": "Chapel Key düşene kadar temizle -> Chapel'a gir", "optional": true, "rewards": ["30% Life Recovery Flasks", "30% Mana Recovery from Flasks"] },
+        { "en": "Search for Armoury (Lever)", "tr": "Armoury'yi ara (kol)", "optional": true, "rewards": [{ "en": "Rare Items", "tr": "Rare eşyalar" }] },
+        { "en": "Go to [[Solitary Confinement]]", "tr": "[[Solitary Confinement]]'a git" }
+      ] }
+    ]
+  },
+  "solitary confinement": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Prisoner", "tr": "Prisoner'ı öldür" },
+        { "en": "Speak to Hooded One", "tr": "Hooded One ile konuş" },
+        { "en": "Return to ship -> Sail to [[Whakapanu Island]]", "tr": "Gemiye dön -> [[Whakapanu Island]]'a yelken aç" }
+      ] }
+    ]
+  },
+  "shrike island": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Corpse Nest", "tr": "Corpse Nest'i ara", "optional": true, "rewards": ["Torn Map Piece (4/4)"] },
+        { "en": "Kill Scourge", "tr": "Scourge'u öldür" },
+        { "en": "Free Matiki -> Return to Ship", "tr": "Matiki'yi kurtar -> Gemiye dön" },
+        { "en": "Speak to Matiki -> Sail to [[Eye of Hinekora]]", "tr": "Matiki ile konuş -> [[Eye of Hinekora]]'ya yelken aç" }
+      ] }
+    ]
+  },
+  "arastas": {
+    "sections": [
+      { "steps": [
+        { "en": "Speak to Missionary Lorandis", "tr": "Missionary Lorandis ile konuş" },
+        { "en": "Search Town Square for Morning Bell", "tr": "Town Square'de Morning Bell'i ara", "optional": true, "rewards": ["Regal Orb (×3)"] },
+        { "en": "Search Cliffside for Evening Bell", "tr": "Cliffside'da Evening Bell'i ara", "optional": true, "rewards": ["Exalted Orb (×3)"] },
+        { "en": "Kill Torvian", "tr": "Torvian'ı öldür" },
+        { "en": "Go to [[The Excavation]]", "tr": "[[The Excavation]]'a git" }
+      ] }
+    ]
+  },
+  "the excavation": {
+    "sections": [
+      { "steps": [
+        { "en": "Kill Benedictus", "tr": "Benedictus'u öldür" },
+        { "en": "Follow Tavakai and Makoru", "tr": "Tavakai ve Makoru'yu takip et" },
+        { "en": "Speak to Hooded One -> Return to [[Kingsmarch]]", "tr": "Hooded One ile konuş -> [[Kingsmarch]]'a dön" }
+      ] }
+    ]
+  },
+  "ngakanu": {
+    "sections": [
+      { "steps": [
+        { "en": "Go to [[Heart of the Tribe]]", "tr": "[[Heart of the Tribe]]'a git" }
+      ] }
+    ]
+  },
+  "heart of the tribe": {
+    "sections": [
+      { "steps": [
+        { "en": "Search for Meeting House", "tr": "Meeting House'u ara", "optional": true, "rewards": [{ "en": "Rare Items", "tr": "Rare eşyalar" }] },
+        { "en": "Fight Tavakai", "tr": "Tavakai ile savaş" },
+        { "en": "Speak to Tavakai -> Return to [[Kingsmarch]]", "tr": "Tavakai ile konuş -> [[Kingsmarch]]'a dön" }
+      ] }
+    ]
+  }
+}

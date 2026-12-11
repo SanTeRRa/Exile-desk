@@ -1,0 +1,9 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default capability for Exile Desk Tauri spike",
+  "windows": ["main", "overlay", "rune-overlay"],
+  "permissions": [
+    "core:default"
+  ]
+}

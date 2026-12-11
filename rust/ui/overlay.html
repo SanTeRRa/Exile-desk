@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Exile Desk Overlay</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="overlay.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header id="drag"><strong id="title"></strong><span id="size-tools"><button id="size-down" type="button" aria-label="Küçült" title="Küçült">A−</button><button id="size-up" type="button" aria-label="Büyüt" title="Büyüt">A+</button></span><button id="close" type="button" aria-label="Kapat">×</button></header>
+  <p id="status" role="status"></p>
+  <section id="campaign" hidden>
+    <div id="map-tools" hidden>
+      <button id="previous" type="button" aria-label="Önceki rota">‹</button><span id="map-index"></span><button id="next" type="button" aria-label="Sonraki rota">›</button>
+      <button id="rotate" type="button" aria-label="Döndür">↻</button>
+      <label>Zoom <input id="zoom" type="range" min="1" max="2.5" step=".1" value="1"></label>
+    </div>
+    <div id="map-view"><img id="map" alt="Campaign rotası" hidden></div>
+    <details id="legend" hidden><summary>İşaretler</summary><div id="legend-images"></div></details>
+  </section>
+  <section id="campaign-text" aria-label="Campaign hedefleri" hidden>
+    <div id="guide" hidden></div>
+    <p id="campaign-boss" hidden></p>
+    <ul id="campaign-rewards" aria-label="Bölge ödülleri" hidden></ul>
+    <ul id="notes"></ul>
+  </section>
+  <section id="gems" hidden>
+    <label>Aşama <select id="stages"></select></label>
+    <ul id="gem-list"></ul>
+  </section>
+  <dl id="shortcuts" hidden>
+    <dt><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd id="route-key">T</kbd></dt><dd>Native rota sayacını göster / gizle</dd><dt><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd id="price-key">D</kbd></dt><dd>Eşya fiyatını göster / gizle</dd>
+  </dl>
+  <section id="price" hidden>
+    <div id="pc-item"></div>
+    <div id="pc-eco" hidden></div>
+    <div class="pc-bar"><select id="pc-league" aria-label="Lig"></select><select id="pc-status" aria-label="İlan durumu">
+      <option value="securable">Anında satın al</option><option value="available">Anında + şahsen</option><option value="online">Çevrimiçi (şahsen)</option><option value="any">Hepsi</option></select>
+      <button id="pc-gear" type="button" aria-label="Fiyat kontrolü ayarları" aria-pressed="false">⚙</button></div>
+    <div id="pc-settings" hidden></div>
+    <div id="pc-filters"></div>
+    <div id="pc-stats"></div>
+    <div class="pc-bar"><button id="pc-search" type="button">Ara</button><button id="pc-open" type="button">Trade’de aç</button><span id="pc-summary"></span></div>
+    <div id="pc-card" hidden></div>
+    <div id="pc-results"></div>
+  </section>
+  <section id="game-overlay-menu" hidden>
+    <button type="button" data-game-panel="campaign-overlay" aria-pressed="false">Campaign</button>
+    <button type="button" data-game-panel="gems-overlay" aria-pressed="false">Skill Gems</button>
+    <button type="button" data-game-panel="shortcuts-overlay" aria-pressed="false">Kısayollar</button>
+    <button type="button" id="game-runes">Rune-Ninja · Ekranı tara (Ctrl+Alt+R)</button>
+    <button type="button" id="game-map">Campaign haritası · Göster / gizle</button>
+    <button type="button" id="game-route">Rota sayacı · Aç / kapat</button>
+    <button type="button" data-chat="hideout">Hideout (/hideout)</button>
+    <button type="button" data-chat="character-select">Karakter seçimi (/exit)</button>
+  </section>
+  <script src="i18n-pages.js"></script>
+  <script src="i18n.js"></script>
+  <script src="campaign-progress.js"></script>
+  <script src="overlay.js"></script>
+  <script src="price.js"></script>
+  <script src="item-card.js"></script>
+</body>
+</html>
